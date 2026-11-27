@@ -1,0 +1,11 @@
+# Provenance and input integrity
+
+- Workspace branch and source snapshot at package preparation: `development/certification-v13`, commit `2517e08a2cfc701d6dca934ef28a1ba905cd2f88`.
+- R-004 and A–D source files are copied byte-for-byte from the corresponding paths under `04_Simulations/switched_bank_v09/` at that workspace snapshot. The package preserves the relative subtree so the certifier's `__file__`-relative imports and result lookups work without repository-root paths.
+- Candidate records are the archived `binary_seed_110.json` and `nonbinary_seed_102.json`. All 40 seed outputs used by the documented selection check are included. The code does not repeat or launch optimizer searches.
+- `reference_results/R004_fresh.json` is an existing audit output copied from `02_Research_Tracks/publication_package/reproduction_artifacts/`; `reference_results/ablation_results.json` and `run_manifest.json` are the archived A–D outputs from the source tree. Their serialized Arb enclosures and input hashes serve as comparison references; wall-clock, CPU, memory and start/end metadata are not expected to match. A second audit copy of the 47 MB A–D output was excluded as redundant; its numerical fields were previously checked against the archived result.
+- `src/.../certification_v1_8c_ablation/run_manifest.json` records the historical A–D run environment, branch/head and input/dependency hashes. It identifies the earlier execution snapshot `04b9e0fbe5898a5537f609e23bde71482aec040c`. It is retained as provenance, not rewritten to the current source commit.
+- The package `manifest.json` records path, byte size and SHA-256 for every included file except itself. Re-run `python tools/verify_manifest.py` after any change. The generated adjacent ZIP checksum is in the `.sha256` sidecar.
+- `PROVENANCE.json` maps copied source/data files to their repository-relative source paths, records their hashes, and flags whether each source path existed in the workspace commit. The two fresh reference outputs were untracked local audit artifacts, so they are not misrepresented as files committed at that snapshot.
+
+The model and all benchmark inputs are synthetic. The package contains no measured hardware data, original scholarly articles, third-party journal PDFs, or bundled dependencies. A hash establishes byte identity only; it is not a rights determination.

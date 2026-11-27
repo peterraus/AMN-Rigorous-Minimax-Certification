@@ -1,0 +1,23 @@
+{
+  "binary": {
+    "seed": 110,
+    "locked_vector_normalized": [
+      0.11570036971667441,
+      0.7666638263826737
+    ],
+    "J_train_total": 0.9517129033260333,
+    "matches_report": true
+  },
+  "nonbinary": {
+    "seed": 102,
+    "locked_vector_normalized": [
+      0.0015226227801600212,
+      0.844168966870018,
+      0.9292587389296059,
+      0.6636193080399604,
+      0.311842212873653
+    ],
+    "J_train_total": 0.9524872026962697,
+    "matches_report": true
+  }
+}

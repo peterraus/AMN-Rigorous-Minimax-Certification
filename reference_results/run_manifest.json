@@ -1,0 +1,89 @@
+{
+  "task": "AMN v1.8c Ohira/R-003B algebra and minimax method ablation",
+  "git_branch": "development/certification-v13",
+  "git_head": "04b9e0fbe5898a5537f609e23bde71482aec040c",
+  "python": "3.14.0 (v3.14.0:ebf955df7a8, Oct  7 2025, 08:20:14) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "python_flint": "0.9.0",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "ablation_budget": {
+    "max_cells": 1025,
+    "precision_bits": 128,
+    "gap_target": "1e-4",
+    "initial_partition": "single outward-rounded closed Cayley square",
+    "priority": "lowest rigorous lower bound first; serial creation tie-break",
+    "candidate_witnesses": "same locked training/validation set for all variants",
+    "variants": {
+      "A": "direct ABCD interval bounds; no dominance; no local witnesses",
+      "B": "direct ABCD + R-003B bounds; no dominance; no local witnesses",
+      "C": "direct ABCD + R-003B bounds; strict dominance; no local witnesses",
+      "D": "unmodified v1.4c strategy, including strict dominance and cell-local witnesses"
+    }
+  },
+  "strict_separation_by_variant": {
+    "A": {
+      "strict_margin_lower": "[-0.0436898152756720582340914062130105183327609492277797828249099812933959065830 +/- 2.33e-77]",
+      "opposite_endpoint_difference": "[0.0464718146384061118784683273904477091805504448812711465846884794657164697449 +/- 5.39e-77]",
+      "strict_separation": false,
+      "binary_status": "resource_limit",
+      "nonbinary_status": "resource_limit"
+    },
+    "B": {
+      "strict_margin_lower": "[0.0005848813803956818624703007166254432968078108416045514769431850889236565805 +/- 6.37e-77]",
+      "opposite_endpoint_difference": "[0.0010900807413484437042212017599086757721586942991831411179804447660843521311 +/- 6.19e-77]",
+      "strict_separation": true,
+      "binary_status": "resource_limit",
+      "nonbinary_status": "resource_limit"
+    },
+    "C": {
+      "strict_margin_lower": "[0.0005848813803956818624703007166254432968078108416045514769431850889236565805 +/- 6.37e-77]",
+      "opposite_endpoint_difference": "[0.0010900807413484437042212017599086757721586942991831411179804447660843521311 +/- 6.19e-77]",
+      "strict_separation": true,
+      "binary_status": "resource_limit",
+      "nonbinary_status": "resource_limit"
+    },
+    "D": {
+      "strict_margin_lower": "[0.0008595933814148738938158719696795443342607212919882331514182056221005639850 +/- 6.00e-77]",
+      "opposite_endpoint_difference": "[0.0010564032882920447961892395909590737562366796265152159631816285196757817801 +/- 7.33e-77]",
+      "strict_separation": true,
+      "binary_status": "certified",
+      "nonbinary_status": "certified"
+    }
+  },
+  "archived_v1_4c_dependency_hashes_all_match": true,
+  "archived_v1_4c_hash_checks": {
+    "04_Simulations/switched_bank_v09/BENCHMARK_PROTOCOL.md": true,
+    "04_Simulations/switched_bank_v09/benchmark_config.json": true,
+    "04_Simulations/switched_bank_v09/model.py": true,
+    "04_Simulations/switched_bank_v09/optimization_engine.py": true,
+    "04_Simulations/switched_bank_v09/de_adapter.py": true,
+    "04_Simulations/switched_bank_v09/verify_benchmark.py": true,
+    "04_Simulations/switched_bank_v09/certification_v1_3b/certifier.py": true,
+    "04_Simulations/switched_bank_v09/certification_v1_4a/minimax_certifier.py": true,
+    "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/FULL_BENCHMARK_REPORT.json": true,
+    "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_110.json": true
+  },
+  "official_v1_4c_certifier_sha256": "02c203ce0917b8adcf6738ca717be701b4334d1b991ec5e1e0f52a35600a3296",
+  "new_artifact_sha256": {
+    "04_Simulations/switched_bank_v09/certification_v1_8c_ablation/ablation_certifier.py": "bc0903f9ea775deb076ee00ce3290467ec973b00fc1bb1a2ea5b59d3fbbdb60d",
+    "04_Simulations/switched_bank_v09/certification_v1_8c_ablation/run_ablation.py": "7d648b22946f9812f2fd9d27c9a464d6a8fe455a69ac81c1aa54afbd2b700276",
+    "04_Simulations/switched_bank_v09/certification_v1_8c_ablation/ohira_r003b_equivalence.py": "611ccfda4b7a9b41f0453918922d6707b874ceaba4fcd0dff6f20e2e51dc0814",
+    "04_Simulations/switched_bank_v09/certification_v1_8c_ablation/test_v1_8c_algebra.py": "ad19b8f6a14d6aa7b9249bff9be24d82e54690516bb8fce37abe0a8c1beb4db2",
+    "04_Simulations/switched_bank_v09/certification_v1_8c_ablation/OHIRA_R003B_ALGEBRA.md": "9e50003741945670a898ddd8cba1197120d4e2ebd1ecc5fc953527c155e7a6f7",
+    "04_Simulations/switched_bank_v09/certification_v1_8c_ablation/README.md": "f9450519e2417d57fd4369b698d5b945fbb6e68cfd354fd4d614db757947b8eb",
+    "04_Simulations/switched_bank_v09/certification_v1_8c_ablation/ablation_results.json": "640ec19847f1fe9cdf167a10c9bf238e4cfd32277113c20f7d568cfc3f8a7767",
+    "04_Simulations/switched_bank_v09/certification_v1_8c_ablation/margin_integrity.py": "2bd61f9d5c23cf3cf1426f2b65a3de6d31c2d8798dc4b4da6a275e9ea7f4dabc",
+    "04_Simulations/switched_bank_v09/certification_v1_8c_ablation/test_margin_integrity.py": "3a17edf74c3673b0d110e6a0b6f68f722942c795f4a7e922b6a6c730f7631355",
+    "04_Simulations/switched_bank_v09/certification_v1_8c_ablation/MARGIN_INTEGRITY_AUDIT_v1_8c.md": "8c16a3dfc75628262e5f286f7a631c47c29f893008c1603405a6bd09d2928a73"
+  },
+  "test_result": "194 passed, 4 warnings, 86 subtests passed",
+  "git_diff_check": "passed",
+  "tracked_diff": "none",
+  "margin_calculation": {
+    "method": "Arb subtraction of serialized result balls; outward-rounded",
+    "precision_bits": 256,
+    "lower_difference": "L_nonbinary - U_binary",
+    "opposite_endpoint_difference": "U_nonbinary - L_binary",
+    "decision": "strict separation iff lower endpoint of lower_difference > 0",
+    "source": "ablation_results.json"
+  }
+}

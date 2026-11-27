@@ -1,0 +1,486 @@
+{
+  "workspace_branch": "development/certification-v13",
+  "workspace_source_commit": "2517e08a2cfc701d6dca934ef28a1ba905cd2f88",
+  "files": {
+    "docs/MARGIN_INTEGRITY_AUDIT_v1_8c.md": {
+      "source_path": "04_Simulations/switched_bank_v09/certification_v1_8c_ablation/MARGIN_INTEGRITY_AUDIT_v1_8c.md",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "8c16a3dfc75628262e5f286f7a631c47c29f893008c1603405a6bd09d2928a73",
+      "source_commit_file_sha256": "8c16a3dfc75628262e5f286f7a631c47c29f893008c1603405a6bd09d2928a73",
+      "copied_package_sha256": "8c16a3dfc75628262e5f286f7a631c47c29f893008c1603405a6bd09d2928a73",
+      "copy_matches_workspace_source": true
+    },
+    "docs/README.md": {
+      "source_path": "04_Simulations/switched_bank_v09/certification_v1_8c_ablation/README.md",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "f9450519e2417d57fd4369b698d5b945fbb6e68cfd354fd4d614db757947b8eb",
+      "source_commit_file_sha256": "f9450519e2417d57fd4369b698d5b945fbb6e68cfd354fd4d614db757947b8eb",
+      "copied_package_sha256": "f9450519e2417d57fd4369b698d5b945fbb6e68cfd354fd4d614db757947b8eb",
+      "copy_matches_workspace_source": true
+    },
+    "reference_results/R004_fresh.json": {
+      "source_path": "02_Research_Tracks/publication_package/reproduction_artifacts/R004_fresh.json",
+      "tracked_at_source_commit": false,
+      "workspace_source_sha256": "5a801900beb0734516b126ab9e218911be5af50371e49143eee5f2d752b802b9",
+      "source_commit_file_sha256": null,
+      "copied_package_sha256": "5a801900beb0734516b126ab9e218911be5af50371e49143eee5f2d752b802b9",
+      "copy_matches_workspace_source": true
+    },
+    "reference_results/ablation_results.json": {
+      "source_path": "04_Simulations/switched_bank_v09/certification_v1_8c_ablation/ablation_results.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "640ec19847f1fe9cdf167a10c9bf238e4cfd32277113c20f7d568cfc3f8a7767",
+      "source_commit_file_sha256": "640ec19847f1fe9cdf167a10c9bf238e4cfd32277113c20f7d568cfc3f8a7767",
+      "copied_package_sha256": "640ec19847f1fe9cdf167a10c9bf238e4cfd32277113c20f7d568cfc3f8a7767",
+      "copy_matches_workspace_source": true
+    },
+    "reference_results/run_manifest.json": {
+      "source_path": "04_Simulations/switched_bank_v09/certification_v1_8c_ablation/run_manifest.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "33eb63bbb63221d975b975448bfe9c4067027292041930580818de638658e92d",
+      "source_commit_file_sha256": "33eb63bbb63221d975b975448bfe9c4067027292041930580818de638658e92d",
+      "copied_package_sha256": "33eb63bbb63221d975b975448bfe9c4067027292041930580818de638658e92d",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/BENCHMARK_PROTOCOL.md": {
+      "source_path": "04_Simulations/switched_bank_v09/BENCHMARK_PROTOCOL.md",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "9fbfda41f7b455f54bf2dcd6301fa3068fa8a7e8bcab04c93d452d7880aac933",
+      "source_commit_file_sha256": "9fbfda41f7b455f54bf2dcd6301fa3068fa8a7e8bcab04c93d452d7880aac933",
+      "copied_package_sha256": "9fbfda41f7b455f54bf2dcd6301fa3068fa8a7e8bcab04c93d452d7880aac933",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/benchmark_config.json": {
+      "source_path": "04_Simulations/switched_bank_v09/benchmark_config.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "83eb765dc0fb5b8803e8bc07c4ea4a69f2e4808fc1a623f51f1ffb664fec40d7",
+      "source_commit_file_sha256": "83eb765dc0fb5b8803e8bc07c4ea4a69f2e4808fc1a623f51f1ffb664fec40d7",
+      "copied_package_sha256": "83eb765dc0fb5b8803e8bc07c4ea4a69f2e4808fc1a623f51f1ffb664fec40d7",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/certification_v1_3b/certifier.py": {
+      "source_path": "04_Simulations/switched_bank_v09/certification_v1_3b/certifier.py",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "d7cd62cdf4dd69e8c2dee21768b18eb266991ff82a78c51f88e089398e4f427c",
+      "source_commit_file_sha256": "d7cd62cdf4dd69e8c2dee21768b18eb266991ff82a78c51f88e089398e4f427c",
+      "copied_package_sha256": "d7cd62cdf4dd69e8c2dee21768b18eb266991ff82a78c51f88e089398e4f427c",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/certification_v1_4a/minimax_certifier.py": {
+      "source_path": "04_Simulations/switched_bank_v09/certification_v1_4a/minimax_certifier.py",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "02c203ce0917b8adcf6738ca717be701b4334d1b991ec5e1e0f52a35600a3296",
+      "source_commit_file_sha256": "02c203ce0917b8adcf6738ca717be701b4334d1b991ec5e1e0f52a35600a3296",
+      "copied_package_sha256": "02c203ce0917b8adcf6738ca717be701b4334d1b991ec5e1e0f52a35600a3296",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/certification_v1_8c_ablation/ablation_certifier.py": {
+      "source_path": "04_Simulations/switched_bank_v09/certification_v1_8c_ablation/ablation_certifier.py",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "bc0903f9ea775deb076ee00ce3290467ec973b00fc1bb1a2ea5b59d3fbbdb60d",
+      "source_commit_file_sha256": "bc0903f9ea775deb076ee00ce3290467ec973b00fc1bb1a2ea5b59d3fbbdb60d",
+      "copied_package_sha256": "bc0903f9ea775deb076ee00ce3290467ec973b00fc1bb1a2ea5b59d3fbbdb60d",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/certification_v1_8c_ablation/margin_integrity.py": {
+      "source_path": "04_Simulations/switched_bank_v09/certification_v1_8c_ablation/margin_integrity.py",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "2bd61f9d5c23cf3cf1426f2b65a3de6d31c2d8798dc4b4da6a275e9ea7f4dabc",
+      "source_commit_file_sha256": "2bd61f9d5c23cf3cf1426f2b65a3de6d31c2d8798dc4b4da6a275e9ea7f4dabc",
+      "copied_package_sha256": "2bd61f9d5c23cf3cf1426f2b65a3de6d31c2d8798dc4b4da6a275e9ea7f4dabc",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/certification_v1_8c_ablation/run_ablation.py": {
+      "source_path": "04_Simulations/switched_bank_v09/certification_v1_8c_ablation/run_ablation.py",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "7d648b22946f9812f2fd9d27c9a464d6a8fe455a69ac81c1aa54afbd2b700276",
+      "source_commit_file_sha256": "7d648b22946f9812f2fd9d27c9a464d6a8fe455a69ac81c1aa54afbd2b700276",
+      "copied_package_sha256": "7d648b22946f9812f2fd9d27c9a464d6a8fe455a69ac81c1aa54afbd2b700276",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/de_adapter.py": {
+      "source_path": "04_Simulations/switched_bank_v09/de_adapter.py",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "b5d878ae15616a4cb7f1e9bfd2ffe7a838bffe0a17c15466bc1653f7e3d19dcb",
+      "source_commit_file_sha256": "b5d878ae15616a4cb7f1e9bfd2ffe7a838bffe0a17c15466bc1653f7e3d19dcb",
+      "copied_package_sha256": "b5d878ae15616a4cb7f1e9bfd2ffe7a838bffe0a17c15466bc1653f7e3d19dcb",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/model.py": {
+      "source_path": "04_Simulations/switched_bank_v09/model.py",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "54f6800fffbc40055fb367e02ffd1fbf5ed53996999933e9b6a083bfd414d03f",
+      "source_commit_file_sha256": "54f6800fffbc40055fb367e02ffd1fbf5ed53996999933e9b6a083bfd414d03f",
+      "copied_package_sha256": "54f6800fffbc40055fb367e02ffd1fbf5ed53996999933e9b6a083bfd414d03f",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/optimization_engine.py": {
+      "source_path": "04_Simulations/switched_bank_v09/optimization_engine.py",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "807f7189990b4fd475a86e1adfd94fe9d61cab605389c5e4f5f6653514d35495",
+      "source_commit_file_sha256": "807f7189990b4fd475a86e1adfd94fe9d61cab605389c5e4f5f6653514d35495",
+      "copied_package_sha256": "807f7189990b4fd475a86e1adfd94fe9d61cab605389c5e4f5f6653514d35495",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/FULL_BENCHMARK_REPORT.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/FULL_BENCHMARK_REPORT.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "eebe8c5aa4d46433a71b37ca8feb7079bfbce5a7e014fff43d6294cdbcb6941b",
+      "source_commit_file_sha256": "eebe8c5aa4d46433a71b37ca8feb7079bfbce5a7e014fff43d6294cdbcb6941b",
+      "copied_package_sha256": "eebe8c5aa4d46433a71b37ca8feb7079bfbce5a7e014fff43d6294cdbcb6941b",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/FULL_BENCHMARK_REPORT.md": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/FULL_BENCHMARK_REPORT.md",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "e781150274976b0b82416c25a2cf89efd7ac8d5ae85d3436389b36dd9ba3f7d7",
+      "source_commit_file_sha256": "e781150274976b0b82416c25a2cf89efd7ac8d5ae85d3436389b36dd9ba3f7d7",
+      "copied_package_sha256": "e781150274976b0b82416c25a2cf89efd7ac8d5ae85d3436389b36dd9ba3f7d7",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_101.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_101.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "e6b5c5ca9b162378989ef0438487c43eadf8a10717bbc98311387e075ef686c0",
+      "source_commit_file_sha256": "e6b5c5ca9b162378989ef0438487c43eadf8a10717bbc98311387e075ef686c0",
+      "copied_package_sha256": "e6b5c5ca9b162378989ef0438487c43eadf8a10717bbc98311387e075ef686c0",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_102.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_102.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "84364049b1b45568daec1ed00ea552ec801a59d183d729cbf1e37d7771981cc2",
+      "source_commit_file_sha256": "84364049b1b45568daec1ed00ea552ec801a59d183d729cbf1e37d7771981cc2",
+      "copied_package_sha256": "84364049b1b45568daec1ed00ea552ec801a59d183d729cbf1e37d7771981cc2",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_103.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_103.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "1b6539fca51d117ff4dfc9ac5b8d22f2f817f93b78983dc9f4719be4ccc5857e",
+      "source_commit_file_sha256": "1b6539fca51d117ff4dfc9ac5b8d22f2f817f93b78983dc9f4719be4ccc5857e",
+      "copied_package_sha256": "1b6539fca51d117ff4dfc9ac5b8d22f2f817f93b78983dc9f4719be4ccc5857e",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_104.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_104.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "069577674dd8d8b84492daa16e8bcbc50141ecd7173d4443dc97bb003f7d2f8b",
+      "source_commit_file_sha256": "069577674dd8d8b84492daa16e8bcbc50141ecd7173d4443dc97bb003f7d2f8b",
+      "copied_package_sha256": "069577674dd8d8b84492daa16e8bcbc50141ecd7173d4443dc97bb003f7d2f8b",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_105.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_105.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "de2ca59237fe62655cb53cdb7abb9095e831f7e98327767180bc3be417607a2a",
+      "source_commit_file_sha256": "de2ca59237fe62655cb53cdb7abb9095e831f7e98327767180bc3be417607a2a",
+      "copied_package_sha256": "de2ca59237fe62655cb53cdb7abb9095e831f7e98327767180bc3be417607a2a",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_106.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_106.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "b925b5ff54b5b2886fc389120894b695e1c97b6fed9855bef8a68ab7605f334b",
+      "source_commit_file_sha256": "b925b5ff54b5b2886fc389120894b695e1c97b6fed9855bef8a68ab7605f334b",
+      "copied_package_sha256": "b925b5ff54b5b2886fc389120894b695e1c97b6fed9855bef8a68ab7605f334b",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_107.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_107.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "d22fd96a46482e7ba0285fe6de2d0ea4b029c1092682e06079c4519eed51ed33",
+      "source_commit_file_sha256": "d22fd96a46482e7ba0285fe6de2d0ea4b029c1092682e06079c4519eed51ed33",
+      "copied_package_sha256": "d22fd96a46482e7ba0285fe6de2d0ea4b029c1092682e06079c4519eed51ed33",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_108.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_108.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "dd591d206320d5f104706db759af2476576d4a4b89c5b844c36bdb48bf87dc3f",
+      "source_commit_file_sha256": "dd591d206320d5f104706db759af2476576d4a4b89c5b844c36bdb48bf87dc3f",
+      "copied_package_sha256": "dd591d206320d5f104706db759af2476576d4a4b89c5b844c36bdb48bf87dc3f",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_109.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_109.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "3e76a45db7d419e69cef2626b24bd4283a648db3229157119459d559a5ea0220",
+      "source_commit_file_sha256": "3e76a45db7d419e69cef2626b24bd4283a648db3229157119459d559a5ea0220",
+      "copied_package_sha256": "3e76a45db7d419e69cef2626b24bd4283a648db3229157119459d559a5ea0220",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_110.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_110.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "4f4cb2b59c66a97372c09f9246352b1bdaa019ec21997d09cb4a1482c3cc68a9",
+      "source_commit_file_sha256": "4f4cb2b59c66a97372c09f9246352b1bdaa019ec21997d09cb4a1482c3cc68a9",
+      "copied_package_sha256": "4f4cb2b59c66a97372c09f9246352b1bdaa019ec21997d09cb4a1482c3cc68a9",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_111.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_111.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "9b8dfc0443f20293d5ff5e7adc18fae438ad3d00f131452f2caa07de02ff0417",
+      "source_commit_file_sha256": "9b8dfc0443f20293d5ff5e7adc18fae438ad3d00f131452f2caa07de02ff0417",
+      "copied_package_sha256": "9b8dfc0443f20293d5ff5e7adc18fae438ad3d00f131452f2caa07de02ff0417",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_112.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_112.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "fd853147886aef2685450087f163241783fad3f02668929258ee8b2586210fde",
+      "source_commit_file_sha256": "fd853147886aef2685450087f163241783fad3f02668929258ee8b2586210fde",
+      "copied_package_sha256": "fd853147886aef2685450087f163241783fad3f02668929258ee8b2586210fde",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_113.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_113.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "be7647768cf941e80c28aa59db55e28be70ae1582e54877618627f0e5555f79f",
+      "source_commit_file_sha256": "be7647768cf941e80c28aa59db55e28be70ae1582e54877618627f0e5555f79f",
+      "copied_package_sha256": "be7647768cf941e80c28aa59db55e28be70ae1582e54877618627f0e5555f79f",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_114.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_114.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "6a4719d3ab9e4bca51e59a602f833e6d8e7b451427e14b5dd53ff83816185b3f",
+      "source_commit_file_sha256": "6a4719d3ab9e4bca51e59a602f833e6d8e7b451427e14b5dd53ff83816185b3f",
+      "copied_package_sha256": "6a4719d3ab9e4bca51e59a602f833e6d8e7b451427e14b5dd53ff83816185b3f",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_115.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_115.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "4c2a7f1a31eddeefdac52f4f0fab48e7a67902d8cf997ec9b8f62104fde692d2",
+      "source_commit_file_sha256": "4c2a7f1a31eddeefdac52f4f0fab48e7a67902d8cf997ec9b8f62104fde692d2",
+      "copied_package_sha256": "4c2a7f1a31eddeefdac52f4f0fab48e7a67902d8cf997ec9b8f62104fde692d2",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_116.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_116.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "3db902fa7414c0dcaeeb53304249682e479439fc226b04a5d0a7c5544e8a21b3",
+      "source_commit_file_sha256": "3db902fa7414c0dcaeeb53304249682e479439fc226b04a5d0a7c5544e8a21b3",
+      "copied_package_sha256": "3db902fa7414c0dcaeeb53304249682e479439fc226b04a5d0a7c5544e8a21b3",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_117.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_117.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "e462c575ae887bcd8fec9b383ec87a0e0c1ddcd604873df4dd412c8e8b9664f3",
+      "source_commit_file_sha256": "e462c575ae887bcd8fec9b383ec87a0e0c1ddcd604873df4dd412c8e8b9664f3",
+      "copied_package_sha256": "e462c575ae887bcd8fec9b383ec87a0e0c1ddcd604873df4dd412c8e8b9664f3",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_118.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_118.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "09fca6b082cd6c6a5c014b4f72aa8c2043d33d516e71cc6664171c8737c65b36",
+      "source_commit_file_sha256": "09fca6b082cd6c6a5c014b4f72aa8c2043d33d516e71cc6664171c8737c65b36",
+      "copied_package_sha256": "09fca6b082cd6c6a5c014b4f72aa8c2043d33d516e71cc6664171c8737c65b36",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_119.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_119.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "e4ba63e74dd00f2a95816227f64b7b07f378efd3a14fc27ba6369cf6da82242c",
+      "source_commit_file_sha256": "e4ba63e74dd00f2a95816227f64b7b07f378efd3a14fc27ba6369cf6da82242c",
+      "copied_package_sha256": "e4ba63e74dd00f2a95816227f64b7b07f378efd3a14fc27ba6369cf6da82242c",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_120.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/binary_seed_120.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "93fca8860b3e03d5eebd8158d94d6b9213ec19b93e01baa5a816fb07dab4cafb",
+      "source_commit_file_sha256": "93fca8860b3e03d5eebd8158d94d6b9213ec19b93e01baa5a816fb07dab4cafb",
+      "copied_package_sha256": "93fca8860b3e03d5eebd8158d94d6b9213ec19b93e01baa5a816fb07dab4cafb",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_101.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_101.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "3382c1ce0936e8e7297b9fcf5525bcd468678edcc9758411b06b44681a0178fd",
+      "source_commit_file_sha256": "3382c1ce0936e8e7297b9fcf5525bcd468678edcc9758411b06b44681a0178fd",
+      "copied_package_sha256": "3382c1ce0936e8e7297b9fcf5525bcd468678edcc9758411b06b44681a0178fd",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_102.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_102.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "7598972ce1f1d013fb3ab03fbe858ec8dd5d37403145dc1fa45e9238580b40ec",
+      "source_commit_file_sha256": "7598972ce1f1d013fb3ab03fbe858ec8dd5d37403145dc1fa45e9238580b40ec",
+      "copied_package_sha256": "7598972ce1f1d013fb3ab03fbe858ec8dd5d37403145dc1fa45e9238580b40ec",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_103.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_103.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "7148367ed3efd265d31ab85f6d11ca1f471f2384f21175accb0dab131c2749d8",
+      "source_commit_file_sha256": "7148367ed3efd265d31ab85f6d11ca1f471f2384f21175accb0dab131c2749d8",
+      "copied_package_sha256": "7148367ed3efd265d31ab85f6d11ca1f471f2384f21175accb0dab131c2749d8",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_104.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_104.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "7fb9243843bac194dc1e7cda9ea0815cad61035e761c8cc52feb6079349c70fc",
+      "source_commit_file_sha256": "7fb9243843bac194dc1e7cda9ea0815cad61035e761c8cc52feb6079349c70fc",
+      "copied_package_sha256": "7fb9243843bac194dc1e7cda9ea0815cad61035e761c8cc52feb6079349c70fc",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_105.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_105.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "15b478df277200cee3b7f08cf3d391cea1ce7ac897dad212ac034617f2782b65",
+      "source_commit_file_sha256": "15b478df277200cee3b7f08cf3d391cea1ce7ac897dad212ac034617f2782b65",
+      "copied_package_sha256": "15b478df277200cee3b7f08cf3d391cea1ce7ac897dad212ac034617f2782b65",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_106.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_106.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "76c6a4580a89bc43b6ec0684c1e85ba324ee41d7c5a261e7975965357d11dd32",
+      "source_commit_file_sha256": "76c6a4580a89bc43b6ec0684c1e85ba324ee41d7c5a261e7975965357d11dd32",
+      "copied_package_sha256": "76c6a4580a89bc43b6ec0684c1e85ba324ee41d7c5a261e7975965357d11dd32",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_107.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_107.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "e2e9c37b7115cd57b4456ce00d93a60c274bba553f8ba0360136d40034059933",
+      "source_commit_file_sha256": "e2e9c37b7115cd57b4456ce00d93a60c274bba553f8ba0360136d40034059933",
+      "copied_package_sha256": "e2e9c37b7115cd57b4456ce00d93a60c274bba553f8ba0360136d40034059933",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_108.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_108.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "92125665378f01f5a26aca3230adf72c9c8b1316d5bb35c0272b76412773df87",
+      "source_commit_file_sha256": "92125665378f01f5a26aca3230adf72c9c8b1316d5bb35c0272b76412773df87",
+      "copied_package_sha256": "92125665378f01f5a26aca3230adf72c9c8b1316d5bb35c0272b76412773df87",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_109.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_109.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "54c8208bd2e62ff1544ad2839fe86c0f898b0c621ab124a09a07f06bf39a8650",
+      "source_commit_file_sha256": "54c8208bd2e62ff1544ad2839fe86c0f898b0c621ab124a09a07f06bf39a8650",
+      "copied_package_sha256": "54c8208bd2e62ff1544ad2839fe86c0f898b0c621ab124a09a07f06bf39a8650",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_110.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_110.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "c463e8a9b825bee4b8155fd370f4e5fad3e920e7d4b19569f9d697a7399f065a",
+      "source_commit_file_sha256": "c463e8a9b825bee4b8155fd370f4e5fad3e920e7d4b19569f9d697a7399f065a",
+      "copied_package_sha256": "c463e8a9b825bee4b8155fd370f4e5fad3e920e7d4b19569f9d697a7399f065a",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_111.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_111.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "f7473625d89cae4a4086989061c1c8b1a399b4b6f586da170a1ddc96ee3a10ba",
+      "source_commit_file_sha256": "f7473625d89cae4a4086989061c1c8b1a399b4b6f586da170a1ddc96ee3a10ba",
+      "copied_package_sha256": "f7473625d89cae4a4086989061c1c8b1a399b4b6f586da170a1ddc96ee3a10ba",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_112.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_112.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "f6a32183f024dddc020deb4594a6a30590b6e444cbf069529c602eb5e8de7653",
+      "source_commit_file_sha256": "f6a32183f024dddc020deb4594a6a30590b6e444cbf069529c602eb5e8de7653",
+      "copied_package_sha256": "f6a32183f024dddc020deb4594a6a30590b6e444cbf069529c602eb5e8de7653",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_113.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_113.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "d0e1912381c3712f3c884140728688589309a4ed2210b7523dfbc15552e412fd",
+      "source_commit_file_sha256": "d0e1912381c3712f3c884140728688589309a4ed2210b7523dfbc15552e412fd",
+      "copied_package_sha256": "d0e1912381c3712f3c884140728688589309a4ed2210b7523dfbc15552e412fd",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_114.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_114.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "24a5bfabe95f6f2f265b15c6ef3e7819a3c4e960495110cd378eb9425a17b3c1",
+      "source_commit_file_sha256": "24a5bfabe95f6f2f265b15c6ef3e7819a3c4e960495110cd378eb9425a17b3c1",
+      "copied_package_sha256": "24a5bfabe95f6f2f265b15c6ef3e7819a3c4e960495110cd378eb9425a17b3c1",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_115.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_115.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "0c2f1f3482b1490f5088a6478b2298fbfea95825cf72cbd80c3913d1fce1fab9",
+      "source_commit_file_sha256": "0c2f1f3482b1490f5088a6478b2298fbfea95825cf72cbd80c3913d1fce1fab9",
+      "copied_package_sha256": "0c2f1f3482b1490f5088a6478b2298fbfea95825cf72cbd80c3913d1fce1fab9",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_116.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_116.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "9d3c9a6e44f4d288152ecf97f96680e6722dad4bc6305b5ccf225dd5ad188d5e",
+      "source_commit_file_sha256": "9d3c9a6e44f4d288152ecf97f96680e6722dad4bc6305b5ccf225dd5ad188d5e",
+      "copied_package_sha256": "9d3c9a6e44f4d288152ecf97f96680e6722dad4bc6305b5ccf225dd5ad188d5e",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_117.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_117.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "1b7d700c0b44d483422aa150988d13d73bab1f7da66d5ae837ec3c22bdcd96ee",
+      "source_commit_file_sha256": "1b7d700c0b44d483422aa150988d13d73bab1f7da66d5ae837ec3c22bdcd96ee",
+      "copied_package_sha256": "1b7d700c0b44d483422aa150988d13d73bab1f7da66d5ae837ec3c22bdcd96ee",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_118.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_118.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "03c5644674628ba59a131d0b3cc6761c7167c9f2c099074f681d5159f4ffca11",
+      "source_commit_file_sha256": "03c5644674628ba59a131d0b3cc6761c7167c9f2c099074f681d5159f4ffca11",
+      "copied_package_sha256": "03c5644674628ba59a131d0b3cc6761c7167c9f2c099074f681d5159f4ffca11",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_119.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_119.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "06f6e11b14c56bfaad470f06a32d5f416ca6826132dbf8648218eebb03ac49f6",
+      "source_commit_file_sha256": "06f6e11b14c56bfaad470f06a32d5f416ca6826132dbf8648218eebb03ac49f6",
+      "copied_package_sha256": "06f6e11b14c56bfaad470f06a32d5f416ca6826132dbf8648218eebb03ac49f6",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_120.json": {
+      "source_path": "04_Simulations/switched_bank_v09/results/benchmark_v1_2a/nonbinary_seed_120.json",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "462853ccf5d37423be5b46b0ebd1beea6545a7dab3fcd5b2e14ffe19625d919f",
+      "source_commit_file_sha256": "462853ccf5d37423be5b46b0ebd1beea6545a7dab3fcd5b2e14ffe19625d919f",
+      "copied_package_sha256": "462853ccf5d37423be5b46b0ebd1beea6545a7dab3fcd5b2e14ffe19625d919f",
+      "copy_matches_workspace_source": true
+    },
+    "src/04_Simulations/switched_bank_v09/verify_benchmark.py": {
+      "source_path": "04_Simulations/switched_bank_v09/verify_benchmark.py",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "8eac6ef7f3f650209a873332781feb1c9486523cfa5be57bf0d023fcd8ab1882",
+      "source_commit_file_sha256": "8eac6ef7f3f650209a873332781feb1c9486523cfa5be57bf0d023fcd8ab1882",
+      "copied_package_sha256": "8eac6ef7f3f650209a873332781feb1c9486523cfa5be57bf0d023fcd8ab1882",
+      "copy_matches_workspace_source": true
+    },
+    "tests/test_certifier.py": {
+      "source_path": "04_Simulations/switched_bank_v09/certification_v1_3b/test_certifier.py",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "96bda6cf01dd141ad14306e345c9c49c5459d972a1d8290e8250cea7fcfc29fc",
+      "source_commit_file_sha256": "96bda6cf01dd141ad14306e345c9c49c5459d972a1d8290e8250cea7fcfc29fc",
+      "copied_package_sha256": "96bda6cf01dd141ad14306e345c9c49c5459d972a1d8290e8250cea7fcfc29fc",
+      "copy_matches_workspace_source": true
+    },
+    "tests/test_margin_integrity.py": {
+      "source_path": "04_Simulations/switched_bank_v09/certification_v1_8c_ablation/test_margin_integrity.py",
+      "tracked_at_source_commit": true,
+      "workspace_source_sha256": "3a17edf74c3673b0d110e6a0b6f68f722942c795f4a7e922b6a6c730f7631355",
+      "source_commit_file_sha256": "3a17edf74c3673b0d110e6a0b6f68f722942c795f4a7e922b6a6c730f7631355",
+      "copied_package_sha256": "1998c55ebd02f27763e1d87065d49b704772a53ab1e656cebec3e5a8fca50802",
+      "adaptation": "Only fixture path changed to package reference_results; assertion logic unchanged."
+    }
+  }
+}

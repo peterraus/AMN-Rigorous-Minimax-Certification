@@ -1,0 +1,7225 @@
+{
+  "J_train_per_frequency": [
+    0.9516502373464304,
+    0.9529686585548686,
+    0.9515952408150998
+  ],
+  "J_train_total": 0.9515952408150998,
+  "J_validation_per_frequency": [
+    0.9514969762503652,
+    0.9528875799196611,
+    0.9514502256405554
+  ],
+  "J_validation_total": 0.9514502256405554,
+  "candidate_evaluations": [
+    {
+      "J_train": 0.9502818938021943,
+      "J_train_per_frequency": [
+        0.9522223750366843,
+        0.9524350119782924,
+        0.9502818938021943
+      ],
+      "error_category": null,
+      "evaluation_number": 1,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.16965787229128182,
+        0.748397751012817
+      ]
+    },
+    {
+      "J_train": 0.9387026816308293,
+      "J_train_per_frequency": [
+        0.9437246533139656,
+        0.9422482935838757,
+        0.9387026816308293
+      ],
+      "error_category": null,
+      "evaluation_number": 2,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.8491718177683651,
+        0.0016480206977576017
+      ]
+    },
+    {
+      "J_train": 0.9025637651964304,
+      "J_train_per_frequency": [
+        0.9310499203995418,
+        0.9177939881803057,
+        0.9025637651964304
+      ],
+      "error_category": null,
+      "evaluation_number": 3,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.6718328683637083,
+        0.8675543109420687
+      ]
+    },
+    {
+      "J_train": 0.9456755063014869,
+      "J_train_per_frequency": [
+        0.9456755063014869,
+        0.9471264865094414,
+        0.9488101444105703
+      ],
+      "error_category": null,
+      "evaluation_number": 4,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.3513315247837454,
+        0.38236937555484474
+      ]
+    },
+    {
+      "J_train": 0.9074379161146591,
+      "J_train_per_frequency": [
+        0.9348100034603499,
+        0.9216973584097581,
+        0.9074379161146591
+      ],
+      "error_category": null,
+      "evaluation_number": 5,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.4760469456668943,
+        0.9893935271538794
+      ]
+    },
+    {
+      "J_train": 0.9461045679222828,
+      "J_train_per_frequency": [
+        0.9461045679222828,
+        0.946834255497495,
+        0.9475350397028539
+      ],
+      "error_category": null,
+      "evaluation_number": 6,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.5462012086063623,
+        0.2605301961302757
+      ]
+    },
+    {
+      "J_train": 0.8925586495830306,
+      "J_train_per_frequency": [
+        0.9214594891185134,
+        0.9091534096835246,
+        0.8925586495830306
+      ],
+      "error_category": null,
+      "evaluation_number": 7,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.9738422362133861,
+        0.6123972092755139
+      ]
+    },
+    {
+      "J_train": 0.9339655827186726,
+      "J_train_per_frequency": [
+        0.9345874298320043,
+        0.9339655827186726,
+        0.9344662198834228
+      ],
+      "error_category": null,
+      "evaluation_number": 8,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.04395057517103851,
+        0.13764856941998005
+      ]
+    },
+    {
+      "J_train": 0.9508160211583477,
+      "J_train_per_frequency": [
+        0.9508160211583477,
+        0.9520880228000772,
+        0.9527314227138328
+      ],
+      "error_category": null,
+      "evaluation_number": 9,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07295669126324356,
+        0.7593178658280522
+      ]
+    },
+    {
+      "J_train": 0.9178345237463919,
+      "J_train_per_frequency": [
+        0.9363193467981482,
+        0.9294487803385219,
+        0.9178345237463919
+      ],
+      "error_category": null,
+      "evaluation_number": 10,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.8774516535922885,
+        0.49060585047118366
+      ]
+    },
+    {
+      "J_train": 0.9346593384717331,
+      "J_train_per_frequency": [
+        0.9468249101619803,
+        0.9407593230338541,
+        0.9346593384717331
+      ],
+      "error_category": null,
+      "evaluation_number": 11,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.5712703336030245,
+        0.6403247977141291
+      ]
+    },
+    {
+      "J_train": 0.9376619059871548,
+      "J_train_per_frequency": [
+        0.9376619059871548,
+        0.9384578115977752,
+        0.9393553192242611
+      ],
+      "error_category": null,
+      "evaluation_number": 12,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.37578034750185907,
+        0.10972100379876792
+      ]
+    },
+    {
+      "J_train": 0.9469699001668913,
+      "J_train_per_frequency": [
+        0.9469699001668913,
+        0.9491837564977805,
+        0.9503477666068246
+      ],
+      "error_category": null,
+      "evaluation_number": 13,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.25045481347478926,
+        0.5028799497522414
+      ]
+    },
+    {
+      "J_train": 0.9419705203315542,
+      "J_train_per_frequency": [
+        0.945759772876336,
+        0.9455289369291534,
+        0.9419705203315542
+      ],
+      "error_category": null,
+      "evaluation_number": 14,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.6955594583414495,
+        0.24716579914093018
+      ]
+    },
+    {
+      "J_train": 0.8905292861067653,
+      "J_train_per_frequency": [
+        0.9235175257702806,
+        0.9080646592399221,
+        0.8905292861067653
+      ],
+      "error_category": null,
+      "evaluation_number": 15,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.7521706451661885,
+        0.8796735485084355
+      ]
+    },
+    {
+      "J_train": 0.9421832956660219,
+      "J_train_per_frequency": [
+        0.9421832956660219,
+        0.9436201824476813,
+        0.9445510132129783
+      ],
+      "error_category": null,
+      "evaluation_number": 16,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.19732097652740777,
+        0.37025014497339725
+      ]
+    },
+    {
+      "J_train": 0.9329294420961068,
+      "J_train_per_frequency": [
+        0.9501138091598067,
+        0.9430094656982849,
+        0.9329294420961068
+      ],
+      "error_category": null,
+      "evaluation_number": 17,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.24083454394713044,
+        0.9146776504348963
+      ]
+    },
+    {
+      "J_train": 0.9330706291325414,
+      "J_train_per_frequency": [
+        0.9400365058546897,
+        0.9378076129465323,
+        0.9330706291325414
+      ],
+      "error_category": null,
+      "evaluation_number": 18,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.8111985281575471,
+        0.3352460286114365
+      ]
+    },
+    {
+      "J_train": 0.9275281589063361,
+      "J_train_per_frequency": [
+        0.9423781521564059,
+        0.9372562637567556,
+        0.9275281589063361
+      ],
+      "error_category": null,
+      "evaluation_number": 19,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.7390877476427704,
+        0.5455114941578358
+      ]
+    },
+    {
+      "J_train": 0.9387169214184393,
+      "J_train_per_frequency": [
+        0.9387169214184393,
+        0.9405920770200861,
+        0.9413663824155767
+      ],
+      "error_category": null,
+      "evaluation_number": 20,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.30946702091023326,
+        0.2045342701021582
+      ]
+    },
+    {
+      "J_train": 0.9417797184441804,
+      "J_train_per_frequency": [
+        0.9509317504328757,
+        0.9476600478946254,
+        0.9417797184441804
+      ],
+      "error_category": null,
+      "evaluation_number": 21,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.43395718932151794,
+        0.6600081212818623
+      ]
+    },
+    {
+      "J_train": 0.9424776002547584,
+      "J_train_per_frequency": [
+        0.9424776002547584,
+        0.9437482799528735,
+        0.9445693648959997
+      ],
+      "error_category": null,
+      "evaluation_number": 22,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.6136808560695499,
+        0.09003766486421227
+      ]
+    },
+    {
+      "J_train": 0.8756158828342788,
+      "J_train_per_frequency": [
+        0.9125996467779786,
+        0.8964620923200189,
+        0.8756158828342788
+      ],
+      "error_category": null,
+      "evaluation_number": 23,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.9356135360430926,
+        0.7869986575096846
+      ]
+    },
+    {
+      "J_train": 0.9430091894907909,
+      "J_train_per_frequency": [
+        0.9430091894907909,
+        0.9450586577704144,
+        0.9461670689312193
+      ],
+      "error_category": null,
+      "evaluation_number": 24,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.11538312677294016,
+        0.46292507322505116
+      ]
+    },
+    {
+      "J_train": 0.945129806878688,
+      "J_train_per_frequency": [
+        0.945129806878688,
+        0.9467606787334045,
+        0.9490672325553837
+      ],
+      "error_category": null,
+      "evaluation_number": 25,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.0171612361446023,
+        0.5932012728881091
+      ]
+    },
+    {
+      "J_train": 0.9242267952003952,
+      "J_train_per_frequency": [
+        0.9339285202689838,
+        0.930193574171877,
+        0.9242267952003952
+      ],
+      "error_category": null,
+      "evaluation_number": 26,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.9625442035030574,
+        0.15684452117420733
+      ]
+    },
+    {
+      "J_train": 0.9069281978577087,
+      "J_train_per_frequency": [
+        0.9345170384776635,
+        0.9208453453687571,
+        0.9069281978577087
+      ],
+      "error_category": null,
+      "evaluation_number": 27,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.519395956536755,
+        0.9622038181405514
+      ]
+    },
+    {
+      "J_train": 0.9448827313331664,
+      "J_train_per_frequency": [
+        0.9448827313331664,
+        0.947096791506478,
+        0.947857947544951
+      ],
+      "error_category": null,
+      "evaluation_number": 28,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.4647638723254204,
+        0.2877198907081038
+      ]
+    },
+    {
+      "J_train": 0.9349320067989622,
+      "J_train_per_frequency": [
+        0.950123714824271,
+        0.9435908505407552,
+        0.9349320067989622
+      ],
+      "error_category": null,
+      "evaluation_number": 29,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.3391748326830566,
+        0.832062941044569
+      ]
+    },
+    {
+      "J_train": 0.9406008356181991,
+      "J_train_per_frequency": [
+        0.9464802388677744,
+        0.9450523574795451,
+        0.9406008356181991
+      ],
+      "error_category": null,
+      "evaluation_number": 30,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.6439481175038964,
+        0.4178607598878443
+      ]
+    },
+    {
+      "J_train": 0.9011072512489049,
+      "J_train_per_frequency": [
+        0.9287346450083968,
+        0.9170492164372066,
+        0.9011072512489049
+      ],
+      "error_category": null,
+      "evaluation_number": 31,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.837030801223591,
+        0.7052750047296286
+      ]
+    },
+    {
+      "J_train": 0.9329175073530019,
+      "J_train_per_frequency": [
+        0.9336202249153719,
+        0.9329175073530019,
+        0.933254016552626
+      ],
+      "error_category": null,
+      "evaluation_number": 32,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.14175839954987168,
+        0.04477075161412358
+      ]
+    },
+    {
+      "J_train": 0.9449261448825245,
+      "J_train_per_frequency": [
+        0.9539067579631008,
+        0.9504982199628651,
+        0.9449261448825245
+      ],
+      "error_category": null,
+      "evaluation_number": 33,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.13456010352820158,
+        0.8572885331232101
+      ]
+    },
+    {
+      "J_train": 0.9316799856170893,
+      "J_train_per_frequency": [
+        0.939521346384581,
+        0.9368246399585215,
+        0.9316799856170893
+      ],
+      "error_category": null,
+      "evaluation_number": 34,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.8144439558964223,
+        0.3927877803798765
+      ]
+    },
+    {
+      "J_train": 0.921263872435938,
+      "J_train_per_frequency": [
+        0.9417427124434931,
+        0.9321936331115086,
+        0.921263872435938
+      ],
+      "error_category": null,
+      "evaluation_number": 35,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.6362462078686804,
+        0.7303728044498712
+      ]
+    },
+    {
+      "J_train": 0.9343014537977589,
+      "J_train_per_frequency": [
+        0.9343197089674441,
+        0.9343014537977589,
+        0.9353021913923981
+      ],
+      "error_category": null,
+      "evaluation_number": 36,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.3161150086671114,
+        0.01958142383955419
+      ]
+    },
+    {
+      "J_train": 0.9435832380500223,
+      "J_train_per_frequency": [
+        0.9508543535304101,
+        0.9492040113187046,
+        0.9435832380500223
+      ],
+      "error_category": null,
+      "evaluation_number": 37,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.4404604001902044,
+        0.6002402729354799
+      ]
+    },
+    {
+      "J_train": 0.9420330114804265,
+      "J_train_per_frequency": [
+        0.9420330114804265,
+        0.9439103716074856,
+        0.9451533255865452
+      ],
+      "error_category": null,
+      "evaluation_number": 38,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.5109845700208098,
+        0.1497139474377036
+      ]
+    },
+    {
+      "J_train": 0.8496762906250899,
+      "J_train_per_frequency": [
+        0.893457529087599,
+        0.8706081343911831,
+        0.8496762906250899
+      ],
+      "error_category": null,
+      "evaluation_number": 39,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.9387443449813873,
+        0.9693553517572582
+      ]
+    },
+    {
+      "J_train": 0.9368388600493959,
+      "J_train_per_frequency": [
+        0.9368388600493959,
+        0.9377042228742933,
+        0.9384343860487245
+      ],
+      "error_category": null,
+      "evaluation_number": 40,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.009222828317433596,
+        0.2807209240272641
+      ]
+    },
+    {
+      "J_train": 0.948401221029209,
+      "J_train_per_frequency": [
+        0.948401221029209,
+        0.9508045394569703,
+        0.9519688580769415
+      ],
+      "error_category": null,
+      "evaluation_number": 41,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.10817712591961026,
+        0.650438041659072
+      ]
+    },
+    {
+      "J_train": 0.9299501961700414,
+      "J_train_per_frequency": [
+        0.9381160361057407,
+        0.9345794547926854,
+        0.9299501961700414
+      ],
+      "error_category": null,
+      "evaluation_number": 42,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.9130343657452613,
+        0.09951615682803094
+      ]
+    },
+    {
+      "J_train": 0.9194741327772545,
+      "J_train_per_frequency": [
+        0.9410501167156288,
+        0.9310211789204133,
+        0.9194741327772545
+      ],
+      "error_category": null,
+      "evaluation_number": 43,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.6060019063297659,
+        0.7775563702452928
+      ]
+    },
+    {
+      "J_train": 0.9485818789075916,
+      "J_train_per_frequency": [
+        0.9492993121199136,
+        0.9501606990266903,
+        0.9485818789075916
+      ],
+      "error_category": null,
+      "evaluation_number": 44,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.41087443521246314,
+        0.4725199134554714
+      ]
+    },
+    {
+      "J_train": 0.9331270304819582,
+      "J_train_per_frequency": [
+        0.9493511670053432,
+        0.9424347082163358,
+        0.9331270304819582
+      ],
+      "error_category": null,
+      "evaluation_number": 45,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.28518650867044926,
+        0.892044176813215
+      ]
+    },
+    {
+      "J_train": 0.9380055378276183,
+      "J_train_per_frequency": [
+        0.9436050497445151,
+        0.9419979955696836,
+        0.9380055378276183
+      ],
+      "error_category": null,
+      "evaluation_number": 46,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.7306534310337156,
+        0.35803212877362967
+      ]
+    },
+    {
+      "J_train": 0.9249204109196193,
+      "J_train_per_frequency": [
+        0.9403744513351524,
+        0.9351855036741225,
+        0.9249204109196193
+      ],
+      "error_category": null,
+      "evaluation_number": 47,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.7873909648042172,
+        0.5227654869668186
+      ]
+    },
+    {
+      "J_train": 0.9382855047198836,
+      "J_train_per_frequency": [
+        0.9382855047198836,
+        0.9390330886522656,
+        0.9406489343340491
+      ],
+      "error_category": null,
+      "evaluation_number": 48,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.23290381114929914,
+        0.2271887632086873
+      ]
+    },
+    {
+      "J_train": 0.9475343038240751,
+      "J_train_per_frequency": [
+        0.9475343038240751,
+        0.9500002921699343,
+        0.9508902151955484
+      ],
+      "error_category": null,
+      "evaluation_number": 49,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.20598411629907787,
+        0.557768635218963
+      ]
+    },
+    {
+      "J_train": 0.9383850350531934,
+      "J_train_per_frequency": [
+        0.9437674779990262,
+        0.9421062489838874,
+        0.9383850350531934
+      ],
+      "error_category": null,
+      "evaluation_number": 50,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.7762223342433572,
+        0.19218560052104294
+      ]
+    },
+    {
+      "J_train": 0.8891082087679489,
+      "J_train_per_frequency": [
+        0.9229079840227458,
+        0.9073184831802765,
+        0.8891082087679489
+      ],
+      "error_category": null,
+      "evaluation_number": 51,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.7037496492266655,
+        0.9346785822417587
+      ]
+    },
+    {
+      "J_train": 0.9417067306950662,
+      "J_train_per_frequency": [
+        0.9417067306950662,
+        0.9438525743014764,
+        0.9449662043101957
+      ],
+      "error_category": null,
+      "evaluation_number": 52,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.27400291874073446,
+        0.31539773871190846
+      ]
+    },
+    {
+      "J_train": 0.9346660327594621,
+      "J_train_per_frequency": [
+        0.9484803631091898,
+        0.9422259619029564,
+        0.9346660327594621
+      ],
+      "error_category": null,
+      "evaluation_number": 53,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.39861897588707507,
+        0.7972406474873424
+      ]
+    },
+    {
+      "J_train": 0.9422551808073248,
+      "J_train_per_frequency": [
+        0.947979098788734,
+        0.9467970104200618,
+        0.9422551808073248
+      ],
+      "error_category": null,
+      "evaluation_number": 54,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.5782168763689697,
+        0.45283562084659934
+      ]
+    },
+    {
+      "J_train": 0.8955411708697186,
+      "J_train_per_frequency": [
+        0.9247179409161485,
+        0.9122018001847376,
+        0.8955411708697186
+      ],
+      "error_category": null,
+      "evaluation_number": 55,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.9007632308639586,
+        0.6781159723177552
+      ]
+    },
+    {
+      "J_train": 0.9326576523547898,
+      "J_train_per_frequency": [
+        0.9332870514438323,
+        0.9335305386520123,
+        0.9326576523547898
+      ],
+      "error_category": null,
+      "evaluation_number": 56,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.08040681784041226,
+        0.07183824060484767
+      ]
+    },
+    {
+      "J_train": 0.9423014224170948,
+      "J_train_per_frequency": [
+        0.9535708254526826,
+        0.9489785268207948,
+        0.9423014224170948
+      ],
+      "error_category": null,
+      "evaluation_number": 57,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.052621419774368405,
+        0.9501603690441698
+      ]
+    },
+    {
+      "J_train": 0.9163925373309182,
+      "J_train_per_frequency": [
+        0.9302982089565355,
+        0.925910891605066,
+        0.9163925373309182
+      ],
+      "error_category": null,
+      "evaluation_number": 58,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.9978862502612174,
+        0.299915922107175
+      ]
+    },
+    {
+      "J_train": 0.939638416254128,
+      "J_train_per_frequency": [
+        0.9479845276308674,
+        0.9451189041070975,
+        0.939638416254128
+      ],
+      "error_category": null,
+      "evaluation_number": 59,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.5543684395961463,
+        0.5730477028992027
+      ]
+    },
+    {
+      "J_train": 0.9424751387146443,
+      "J_train_per_frequency": [
+        0.9424751387146443,
+        0.9444525994550561,
+        0.9456949390847297
+      ],
+      "error_category": null,
+      "evaluation_number": 60,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.4996179810259491,
+        0.17690650303848088
+      ]
+    },
+    {
+      "J_train": 0.9424350718173823,
+      "J_train_per_frequency": [
+        0.9516836575102118,
+        0.9487761009890204,
+        0.9424350718173823
+      ],
+      "error_category": null,
+      "evaluation_number": 61,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.3741471932735294,
+        0.6948804808780551
+      ]
+    },
+    {
+      "J_train": 0.942474972824042,
+      "J_train_per_frequency": [
+        0.942474972824042,
+        0.944050536611886,
+        0.9451240499100921
+      ],
+      "error_category": null,
+      "evaluation_number": 62,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.6788023412227631,
+        0.055073761846870184
+      ]
+    },
+    {
+      "J_train": 0.8817672185054406,
+      "J_train_per_frequency": [
+        0.9169246155807054,
+        0.9014630537311418,
+        0.8817672185054406
+      ],
+      "error_category": null,
+      "evaluation_number": 63,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.872491099871695,
+        0.8141686478629708
+      ]
+    },
+    {
+      "J_train": 0.9436961409378347,
+      "J_train_per_frequency": [
+        0.9436961409378347,
+        0.9452159667179373,
+        0.9473433301180652
+      ],
+      "error_category": null,
+      "evaluation_number": 64,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.17710032383911312,
+        0.43590765027329326
+      ]
+    },
+    {
+      "J_train": 0.9515852794044808,
+      "J_train_per_frequency": [
+        0.9515852794044808,
+        0.953476857177637,
+        0.9515910488079303
+      ],
+      "error_category": null,
+      "evaluation_number": 65,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07295669126324356,
+        0.7980128866620362
+      ]
+    },
+    {
+      "J_train": 0.9358839279951932,
+      "J_train_per_frequency": [
+        0.9358839279951932,
+        0.9362224755054188,
+        0.9376786666195188
+      ],
+      "error_category": null,
+      "evaluation_number": 66,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.45593452313914895,
+        0.0016480206977576017
+      ]
+    },
+    {
+      "J_train": 0.9497857572892295,
+      "J_train_per_frequency": [
+        0.9505645660793721,
+        0.9510218357043354,
+        0.9497857572892295
+      ],
+      "error_category": null,
+      "evaluation_number": 67,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.3198683582013473,
+        0.5762692239368334
+      ]
+    },
+    {
+      "J_train": 0.9474245400427928,
+      "J_train_per_frequency": [
+        0.9474245400427928,
+        0.9484733867121151,
+        0.9487636896528584
+      ],
+      "error_category": null,
+      "evaluation_number": 68,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.3854028457140226,
+        0.40942801104392856
+      ]
+    },
+    {
+      "J_train": 0.9420143177189164,
+      "J_train_per_frequency": [
+        0.9539056757806839,
+        0.9480657057213492,
+        0.9420143177189164
+      ],
+      "error_category": null,
+      "evaluation_number": 69,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.20545535103883594,
+        0.8353708029026166
+      ]
+    },
+    {
+      "J_train": 0.9418052129655488,
+      "J_train_per_frequency": [
+        0.949759106656888,
+        0.9475638259519864,
+        0.9418052129655488
+      ],
+      "error_category": null,
+      "evaluation_number": 70,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.4856056161959905,
+        0.5940814242931083
+      ]
+    },
+    {
+      "J_train": 0.9039942455412988,
+      "J_train_per_frequency": [
+        0.9279085113173506,
+        0.917527383745766,
+        0.9039942455412988
+      ],
+      "error_category": null,
+      "evaluation_number": 71,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.9738422362133861,
+        0.508712986134924
+      ]
+    },
+    {
+      "J_train": 0.9351028238409971,
+      "J_train_per_frequency": [
+        0.9351028238409971,
+        0.9352668742723629,
+        0.9358040690558348
+      ],
+      "error_category": null,
+      "evaluation_number": 72,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1138435830386777,
+        0.13764856941998005
+      ]
+    },
+    {
+      "J_train": 0.9504335637873887,
+      "J_train_per_frequency": [
+        0.9504335637873887,
+        0.9524284910598978,
+        0.9521738826553376
+      ],
+      "error_category": null,
+      "evaluation_number": 73,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.17820433399174362,
+        0.6865881042322144
+      ]
+    },
+    {
+      "J_train": 0.9206347444540114,
+      "J_train_per_frequency": [
+        0.9408056288940377,
+        0.9320958873559024,
+        0.9206347444540114
+      ],
+      "error_category": null,
+      "evaluation_number": 74,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.7421868445213485,
+        0.6257152199154462
+      ]
+    },
+    {
+      "J_train": 0.9477478262294582,
+      "J_train_per_frequency": [
+        0.9477478262294582,
+        0.9497182899937658,
+        0.9496234223954333
+      ],
+      "error_category": null,
+      "evaluation_number": 75,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.433811521041207,
+        0.41909632203169167
+      ]
+    },
+    {
+      "J_train": 0.9479029136494161,
+      "J_train_per_frequency": [
+        0.9524380683364365,
+        0.9522350367908095,
+        0.9479029136494161
+      ],
+      "error_category": null,
+      "evaluation_number": 76,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.20667813916224986,
+        0.7567477595293894
+      ]
+    },
+    {
+      "J_train": 0.932107531546161,
+      "J_train_per_frequency": [
+        0.9468132276800448,
+        0.939991964593755,
+        0.932107531546161
+      ],
+      "error_category": null,
+      "evaluation_number": 77,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.4301331247258582,
+        0.8057537949644029
+      ]
+    },
+    {
+      "J_train": 0.9092987707420235,
+      "J_train_per_frequency": [
+        0.9348584238555059,
+        0.9240498044613773,
+        0.9092987707420235
+      ],
+      "error_category": null,
+      "evaluation_number": 78,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.6955594583414495,
+        0.7817559131483676
+      ]
+    },
+    {
+      "J_train": 0.9384408759989722,
+      "J_train_per_frequency": [
+        0.9438570013434415,
+        0.9419870572119798,
+        0.9384408759989722
+      ],
+      "error_category": null,
+      "evaluation_number": 79,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.7521706451661885,
+        0.2642956443571247
+      ]
+    },
+    {
+      "J_train": 0.9452571589491802,
+      "J_train_per_frequency": [
+        0.9452571589491802,
+        0.9470251109742402,
+        0.9486284498381817
+      ],
+      "error_category": null,
+      "evaluation_number": 80,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.09133725383676561,
+        0.5397530212067068
+      ]
+    },
+    {
+      "J_train": 0.9136015155581864,
+      "J_train_per_frequency": [
+        0.9380801857967469,
+        0.92603584133326,
+        0.9136015155581864
+      ],
+      "error_category": null,
+      "evaluation_number": 81,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.5187268925365061,
+        0.9146776504348963
+      ]
+    },
+    {
+      "J_train": 0.946392952218452,
+      "J_train_per_frequency": [
+        0.9532016663305493,
+        0.9522428242929527,
+        0.946392952218452
+      ],
+      "error_category": null,
+      "evaluation_number": 82,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.06118263863027096,
+        0.8917539921822026
+      ]
+    },
+    {
+      "J_train": 0.9503191994488632,
+      "J_train_per_frequency": [
+        0.9521621915800221,
+        0.9537650886133839,
+        0.9503191994488632
+      ],
+      "error_category": null,
+      "evaluation_number": 83,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.04206626478116959,
+        0.8363825842168464
+      ]
+    },
+    {
+      "J_train": 0.9232278245526927,
+      "J_train_per_frequency": [
+        0.9430298438652595,
+        0.9333314192841248,
+        0.9232278245526927
+      ],
+      "error_category": null,
+      "evaluation_number": 84,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.5629679943758065,
+        0.780674479319714
+      ]
+    },
+    {
+      "J_train": 0.9415149310581024,
+      "J_train_per_frequency": [
+        0.9539265324744342,
+        0.9475080554532631,
+        0.9415149310581024
+      ],
+      "error_category": null,
+      "evaluation_number": 85,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1935497288359329,
+        0.8553037351217467
+      ]
+    },
+    {
+      "J_train": 0.9403725817220755,
+      "J_train_per_frequency": [
+        0.9524718908281837,
+        0.9481523439590471,
+        0.9403725817220755
+      ],
+      "error_category": null,
+      "evaluation_number": 86,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.03710688999854028,
+        0.977784400456585
+      ]
+    },
+    {
+      "J_train": 0.9001738714280476,
+      "J_train_per_frequency": [
+        0.9302218663732864,
+        0.9158319426126936,
+        0.9001738714280476
+      ],
+      "error_category": null,
+      "evaluation_number": 87,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.6243582423116311,
+        0.9265370167559013
+      ]
+    },
+    {
+      "J_train": 0.9497018357647856,
+      "J_train_per_frequency": [
+        0.9497018357647856,
+        0.9507626090067288,
+        0.9515107472019907
+      ],
+      "error_category": null,
+      "evaluation_number": 88,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1870956964410072,
+        0.638317713572178
+      ]
+    },
+    {
+      "J_train": 0.8956553799599427,
+      "J_train_per_frequency": [
+        0.9231859483902194,
+        0.9119519904295841,
+        0.8956553799599427
+      ],
+      "error_category": null,
+      "evaluation_number": 89,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.9670166561143895,
+        0.5932012728881091
+      ]
+    },
+    {
+      "J_train": 0.9357415689686102,
+      "J_train_per_frequency": [
+        0.9357415689686102,
+        0.9369877560796559,
+        0.9372358111191857
+      ],
+      "error_category": null,
+      "evaluation_number": 90,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.21223739755805582,
+        0.15684452117420733
+      ]
+    },
+    {
+      "J_train": 0.8846917976245099,
+      "J_train_per_frequency": [
+        0.9190484769978775,
+        0.9039945543298659,
+        0.8846917976245099
+      ],
+      "error_category": null,
+      "evaluation_number": 91,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.8488377289798,
+        0.8175838550267882
+      ]
+    },
+    {
+      "J_train": 0.9308144681591404,
+      "J_train_per_frequency": [
+        0.9465501962459653,
+        0.9386161532828629,
+        0.9308144681591404
+      ],
+      "error_category": null,
+      "evaluation_number": 92,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.4647638723254204,
+        0.7896927713300101
+      ]
+    },
+    {
+      "J_train": 0.9143204374058709,
+      "J_train_per_frequency": [
+        0.9385593439471688,
+        0.9264184105718686,
+        0.9143204374058709
+      ],
+      "error_category": null,
+      "evaluation_number": 93,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.4985597883913442,
+        0.9240294519113377
+      ]
+    },
+    {
+      "J_train": 0.9383756079000644,
+      "J_train_per_frequency": [
+        0.9522093092765059,
+        0.9462106331774145,
+        0.9383756079000644
+      ],
+      "error_category": null,
+      "evaluation_number": 94,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.30634395964443684,
+        0.804034611210227
+      ]
+    },
+    {
+      "J_train": 0.8768587430395856,
+      "J_train_per_frequency": [
+        0.9141374371164218,
+        0.896248829749622,
+        0.8768587430395856
+      ],
+      "error_category": null,
+      "evaluation_number": 95,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.837030801223591,
+        0.890190435340628
+      ]
+    },
+    {
+      "J_train": 0.9465533407885687,
+      "J_train_per_frequency": [
+        0.9531616157287662,
+        0.9514432644353166,
+        0.9465533407885687
+      ],
+      "error_category": null,
+      "evaluation_number": 96,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.14175839954987168,
+        0.8279272022191435
+      ]
+    },
+    {
+      "J_train": 0.9435211202540053,
+      "J_train_per_frequency": [
+        0.9435211202540053,
+        0.9454675800166285,
+        0.9471479364680352
+      ],
+      "error_category": null,
+      "evaluation_number": 97,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.13456010352820158,
+        0.4650094763492234
+      ]
+    },
+    {
+      "J_train": 0.9449918740755759,
+      "J_train_per_frequency": [
+        0.94829668544799,
+        0.9483592976741146,
+        0.9449918740755759
+      ],
+      "error_category": null,
+      "evaluation_number": 98,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.5666478436528251,
+        0.3927877803798765
+      ]
+    },
+    {
+      "J_train": 0.9298194832367916,
+      "J_train_per_frequency": [
+        0.9455300398938267,
+        0.9384229203420489,
+        0.9298194832367916
+      ],
+      "error_category": null,
+      "evaluation_number": 99,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.4373835289152339,
+        0.8254313681973144
+      ]
+    },
+    {
+      "J_train": 0.9337173438496967,
+      "J_train_per_frequency": [
+        0.9482022913568466,
+        0.9410045406202004,
+        0.9337173438496967
+      ],
+      "error_category": null,
+      "evaluation_number": 100,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.5023051743046381,
+        0.7188795807124906
+      ]
+    },
+    {
+      "J_train": 0.9359042495769869,
+      "J_train_per_frequency": [
+        0.9359042495769869,
+        0.9364095224913375,
+        0.937684051961535
+      ],
+      "error_category": null,
+      "evaluation_number": 101,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.4404604001902044,
+        0.014451864939433845
+      ]
+    },
+    {
+      "J_train": 0.9435063163853082,
+      "J_train_per_frequency": [
+        0.9544291665240573,
+        0.9495557403683003,
+        0.9435063163853082
+      ],
+      "error_category": null,
+      "evaluation_number": 102,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.06376640997648253,
+        0.9271428193897009
+      ]
+    },
+    {
+      "J_train": 0.9441102643924729,
+      "J_train_per_frequency": [
+        0.9441102643924729,
+        0.9457327716826005,
+        0.9476067132270993
+      ],
+      "error_category": null,
+      "evaluation_number": 103,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.17969859481282752,
+        0.44395573010224354
+      ]
+    },
+    {
+      "J_train": 0.9321625746966382,
+      "J_train_per_frequency": [
+        0.934068524516787,
+        0.9331675774892468,
+        0.9321625746966382
+      ],
+      "error_category": null,
+      "evaluation_number": 104,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.02581424149684608,
+        0.017281392886138502
+      ]
+    },
+    {
+      "J_train": 0.9427320378450821,
+      "J_train_per_frequency": [
+        0.9427320378450821,
+        0.944717890869716,
+        0.9460728534836786
+      ],
+      "error_category": null,
+      "evaluation_number": 105,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.4597359333540517,
+        0.20981077718783114
+      ]
+    },
+    {
+      "J_train": 0.946029811438208,
+      "J_train_per_frequency": [
+        0.9531515733189954,
+        0.9509384961771093,
+        0.946029811438208
+      ],
+      "error_category": null,
+      "evaluation_number": 106,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.2520816846882207,
+        0.7454787519527599
+      ]
+    },
+    {
+      "J_train": 0.9376817300397031,
+      "J_train_per_frequency": [
+        0.9509757180340868,
+        0.9455726913429312,
+        0.9376817300397031
+      ],
+      "error_category": null,
+      "evaluation_number": 107,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.36049185192678124,
+        0.7775563702452928
+      ]
+    },
+    {
+      "J_train": 0.9505195825616722,
+      "J_train_per_frequency": [
+        0.9525956174079404,
+        0.9532016908984068,
+        0.9505195825616722
+      ],
+      "error_category": null,
+      "evaluation_number": 108,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.09202025324339047,
+        0.807855025283061
+      ]
+    },
+    {
+      "J_train": 0.9407209206412902,
+      "J_train_per_frequency": [
+        0.9407209206412902,
+        0.9418299157964808,
+        0.9438805606255939
+      ],
+      "error_category": null,
+      "evaluation_number": 109,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.20745136892828608,
+        0.32670168951153755
+      ]
+    },
+    {
+      "J_train": 0.9433529555063657,
+      "J_train_per_frequency": [
+        0.9433529555063657,
+        0.94515243376197,
+        0.9469442620331644
+      ],
+      "error_category": null,
+      "evaluation_number": 110,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.16103844216559082,
+        0.44049387716222554
+      ]
+    },
+    {
+      "J_train": 0.9477835507786208,
+      "J_train_per_frequency": [
+        0.9530501497591901,
+        0.953454655814938,
+        0.9477835507786208
+      ],
+      "error_category": null,
+      "evaluation_number": 111,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07823426875984296,
+        0.8549017790756979
+      ]
+    },
+    {
+      "J_train": 0.9431659198575677,
+      "J_train_per_frequency": [
+        0.9431659198575677,
+        0.9450651739193816,
+        0.9463255939933715
+      ],
+      "error_category": null,
+      "evaluation_number": 112,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.4537591105909087,
+        0.2271887632086873
+      ]
+    },
+    {
+      "J_train": 0.9459553018570626,
+      "J_train_per_frequency": [
+        0.9459553018570626,
+        0.9478912513495745,
+        0.9492779988040986
+      ],
+      "error_category": null,
+      "evaluation_number": 113,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.09265610799775459,
+        0.557768635218963
+      ]
+    },
+    {
+      "J_train": 0.9452076826644853,
+      "J_train_per_frequency": [
+        0.9452076826644853,
+        0.9473441748977955,
+        0.9487603489380435
+      ],
+      "error_category": null,
+      "evaluation_number": 114,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1885730673384387,
+        0.47282913217526634
+      ]
+    },
+    {
+      "J_train": 0.8694424882051038,
+      "J_train_per_frequency": [
+        0.9085969325533878,
+        0.8894094085675351,
+        0.8694424882051038
+      ],
+      "error_category": null,
+      "evaluation_number": 115,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.8456630696298358,
+        0.9346785822417587
+      ]
+    },
+    {
+      "J_train": 0.9508410857798011,
+      "J_train_per_frequency": [
+        0.9508410857798011,
+        0.9520796644133341,
+        0.9524120234383807
+      ],
+      "error_category": null,
+      "evaluation_number": 116,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.042154985130764544,
+        0.7683750634314492
+      ]
+    },
+    {
+      "J_train": 0.857684704391928,
+      "J_train_per_frequency": [
+        0.899811114573018,
+        0.8784292664103477,
+        0.857684704391928
+      ],
+      "error_category": null,
+      "evaluation_number": 117,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.9148320639434299,
+        0.9410488216672093
+      ]
+    },
+    {
+      "J_train": 0.8956906440044349,
+      "J_train_per_frequency": [
+        0.9280438310753324,
+        0.9119260697211097,
+        0.8956906440044349
+      ],
+      "error_category": null,
+      "evaluation_number": 118,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.5782168763689697,
+        0.9942263137193377
+      ]
+    },
+    {
+      "J_train": 0.9455467213052122,
+      "J_train_per_frequency": [
+        0.9535815650283727,
+        0.9518413377026562,
+        0.9455467213052122
+      ],
+      "error_category": null,
+      "evaluation_number": 119,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.01575018768198788,
+        0.9275636761449277
+      ]
+    },
+    {
+      "J_train": 0.9483358121243247,
+      "J_train_per_frequency": [
+        0.9524388269554678,
+        0.9521718435100452,
+        0.9483358121243247
+      ],
+      "error_category": null,
+      "evaluation_number": 120,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.15465123439207673,
+        0.7975069960049213
+      ]
+    },
+    {
+      "J_train": 0.9443648549892628,
+      "J_train_per_frequency": [
+        0.9443648549892628,
+        0.9460095815538563,
+        0.947940910616438
+      ],
+      "error_category": null,
+      "evaluation_number": 121,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.15317826543468982,
+        0.4704346676589921
+      ]
+    },
+    {
+      "J_train": 0.9470391400082729,
+      "J_train_per_frequency": [
+        0.9470391400082729,
+        0.9488113417502609,
+        0.9500512054175315
+      ],
+      "error_category": null,
+      "evaluation_number": 122,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.16690593780840213,
+        0.5464310866082087
+      ]
+    },
+    {
+      "J_train": 0.942386209829508,
+      "J_train_per_frequency": [
+        0.9545746006484661,
+        0.9477230985671686,
+        0.942386209829508
+      ],
+      "error_category": null,
+      "evaluation_number": 123,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.13480288116261363,
+        0.894013152224943
+      ]
+    },
+    {
+      "J_train": 0.9479694048079026,
+      "J_train_per_frequency": [
+        0.9523315777427342,
+        0.95235580893455,
+        0.9479694048079026
+      ],
+      "error_category": null,
+      "evaluation_number": 124,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.18906898140290995,
+        0.7675095583545044
+      ]
+    },
+    {
+      "J_train": 0.9427244013765487,
+      "J_train_per_frequency": [
+        0.9516964614839111,
+        0.9490154491372681,
+        0.9427244013765487
+      ],
+      "error_category": null,
+      "evaluation_number": 125,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.3641026800284743,
+        0.6948804808780551
+      ]
+    },
+    {
+      "J_train": 0.9066336704163908,
+      "J_train_per_frequency": [
+        0.9334975417163706,
+        0.9213218494308125,
+        0.9066336704163908
+      ],
+      "error_category": null,
+      "evaluation_number": 126,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.6788023412227631,
+        0.8236820594756864
+      ]
+    },
+    {
+      "J_train": 0.9503772126705772,
+      "J_train_per_frequency": [
+        0.9512495615337382,
+        0.9514798551647579,
+        0.9503772126705772
+      ],
+      "error_category": null,
+      "evaluation_number": 127,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.2688899076710814,
+        0.6342038906295784
+      ]
+    },
+    {
+      "J_train": 0.9503350526495155,
+      "J_train_per_frequency": [
+        0.9521503334547897,
+        0.9523162196823146,
+        0.9503350526495155
+      ],
+      "error_category": null,
+      "evaluation_number": 128,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.17710032383911312,
+        0.7392387621803209
+      ]
+    },
+    {
+      "J_train": 0.9364059896335747,
+      "J_train_per_frequency": [
+        0.9501393100550078,
+        0.9439573065880026,
+        0.9364059896335747
+      ],
+      "error_category": null,
+      "evaluation_number": 129,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.36381462891462946,
+        0.7980128866620362
+      ]
+    },
+    {
+      "J_train": 0.9487550852452548,
+      "J_train_per_frequency": [
+        0.953253021613314,
+        0.953592819436018,
+        0.9487550852452548
+      ],
+      "error_category": null,
+      "evaluation_number": 130,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.04435343947261572,
+        0.862788281403482
+      ]
+    },
+    {
+      "J_train": 0.9461359318699862,
+      "J_train_per_frequency": [
+        0.9461359318699862,
+        0.9480882427971206,
+        0.9494857012380313
+      ],
+      "error_category": null,
+      "evaluation_number": 131,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07424857693634934,
+        0.5762692239368334
+      ]
+    },
+    {
+      "J_train": 0.9350628018694498,
+      "J_train_per_frequency": [
+        0.9508322296840784,
+        0.9429769287177693,
+        0.9350628018694498
+      ],
+      "error_category": null,
+      "evaluation_number": 132,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.12243384006433189,
+        0.9828714454779401
+      ]
+    },
+    {
+      "J_train": 0.9505327371573029,
+      "J_train_per_frequency": [
+        0.9510408607683675,
+        0.9515983026313105,
+        0.9505327371573029
+      ],
+      "error_category": null,
+      "evaluation_number": 133,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.2613036863701045,
+        0.6345616134349257
+      ]
+    },
+    {
+      "J_train": 0.9346167909706988,
+      "J_train_per_frequency": [
+        0.9506350752515388,
+        0.943440384131525,
+        0.9346167909706988
+      ],
+      "error_category": null,
+      "evaluation_number": 134,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.2853066616251577,
+        0.8719363386626355
+      ]
+    },
+    {
+      "J_train": 0.9197433324822306,
+      "J_train_per_frequency": [
+        0.9412090737460875,
+        0.9319115418287233,
+        0.9197433324822306
+      ],
+      "error_category": null,
+      "evaluation_number": 135,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.3590478467188508,
+        0.9800241667544469
+      ]
+    },
+    {
+      "J_train": 0.9208588546789775,
+      "J_train_per_frequency": [
+        0.9415596997104216,
+        0.9311950434933614,
+        0.9208588546789775
+      ],
+      "error_category": null,
+      "evaluation_number": 136,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.479999932965957,
+        0.8791439926135354
+      ]
+    },
+    {
+      "J_train": 0.9477702336430358,
+      "J_train_per_frequency": [
+        0.9477702336430358,
+        0.9502518317883849,
+        0.9511967522277587
+      ],
+      "error_category": null,
+      "evaluation_number": 137,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.17820433399174362,
+        0.5831780763983261
+      ]
+    },
+    {
+      "J_train": 0.9490089118815325,
+      "J_train_per_frequency": [
+        0.9490089118815325,
+        0.9507241838122481,
+        0.951338210195316
+      ],
+      "error_category": null,
+      "evaluation_number": 138,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.16231904453912993,
+        0.6243530124193057
+      ]
+    },
+    {
+      "J_train": 0.9321741776784731,
+      "J_train_per_frequency": [
+        0.9469251890320778,
+        0.9399937796933557,
+        0.9321741776784731
+      ],
+      "error_category": null,
+      "evaluation_number": 139,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.433811521041207,
+        0.8013519193627872
+      ]
+    },
+    {
+      "J_train": 0.9382492694616735,
+      "J_train_per_frequency": [
+        0.9530455738852945,
+        0.9449489743058492,
+        0.9382492694616735
+      ],
+      "error_category": null,
+      "evaluation_number": 140,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.14728112309239805,
+        0.932082120096311
+      ]
+    },
+    {
+      "J_train": 0.9416233377859622,
+      "J_train_per_frequency": [
+        0.9416233377859622,
+        0.9440006580035673,
+        0.9447490186047104
+      ],
+      "error_category": null,
+      "evaluation_number": 141,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.006538529957434536,
+        0.5028799497522414
+      ]
+    },
+    {
+      "J_train": 0.9472085641115222,
+      "J_train_per_frequency": [
+        0.9472085641115222,
+        0.9487833656777847,
+        0.9492847967782768
+      ],
+      "error_category": null,
+      "evaluation_number": 142,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.34582450831935485,
+        0.43701151333516464
+      ]
+    },
+    {
+      "J_train": 0.9370318067350298,
+      "J_train_per_frequency": [
+        0.9370318067350298,
+        0.9375416635902467,
+        0.9381508054541228
+      ],
+      "error_category": null,
+      "evaluation_number": 143,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.049459447618573904,
+        0.2642956443571247
+      ]
+    },
+    {
+      "J_train": 0.9463170549122593,
+      "J_train_per_frequency": [
+        0.9463170549122593,
+        0.9480519790386538,
+        0.9492857951880979
+      ],
+      "error_category": null,
+      "evaluation_number": 144,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.2303065218603879,
+        0.4781095271464437
+      ]
+    },
+    {
+      "J_train": 0.8886993870378395,
+      "J_train_per_frequency": [
+        0.9223064597453552,
+        0.9065278915696828,
+        0.8886993870378395
+      ],
+      "error_category": null,
+      "evaluation_number": 145,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.7679236451381868,
+        0.8767695249989629
+      ]
+    },
+    {
+      "J_train": 0.9378763811352081,
+      "J_train_per_frequency": [
+        0.9506510429381102,
+        0.9456544955381968,
+        0.9378763811352081
+      ],
+      "error_category": null,
+      "evaluation_number": 146,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.05234470904755917,
+        0.995869125124405
+      ]
+    },
+    {
+      "J_train": 0.8738580616684144,
+      "J_train_per_frequency": [
+        0.9111429897532382,
+        0.8944415753169254,
+        0.8738580616684144
+      ],
+      "error_category": null,
+      "evaluation_number": 147,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.9230137559199755,
+        0.8170516069803853
+      ]
+    },
+    {
+      "J_train": 0.8901893986898721,
+      "J_train_per_frequency": [
+        0.9200755383480298,
+        0.9070977889906114,
+        0.8901893986898721
+      ],
+      "error_category": null,
+      "evaluation_number": 148,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.9823913731888773,
+        0.6213704279694867
+      ]
+    },
+    {
+      "J_train": 0.9405538538974916,
+      "J_train_per_frequency": [
+        0.9524920418619611,
+        0.9483691553737006,
+        0.9405538538974916
+      ],
+      "error_category": null,
+      "evaluation_number": 149,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.03293008661049823,
+        0.9779670524876565
+      ]
+    },
+    {
+      "J_train": 0.9344142295882171,
+      "J_train_per_frequency": [
+        0.9461035504001831,
+        0.9413889080402004,
+        0.9344142295882171
+      ],
+      "error_category": null,
+      "evaluation_number": 150,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.6136808560695499,
+        0.5921140363207087
+      ]
+    },
+    {
+      "J_train": 0.9487502590721839,
+      "J_train_per_frequency": [
+        0.949537081436955,
+        0.9504525952250767,
+        0.9487502590721839
+      ],
+      "error_category": null,
+      "evaluation_number": 151,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.381761962082237,
+        0.5015164422789935
+      ]
+    },
+    {
+      "J_train": 0.932998326525045,
+      "J_train_per_frequency": [
+        0.9342495015604035,
+        0.9335934221740426,
+        0.932998326525045
+      ],
+      "error_category": null,
+      "evaluation_number": 152,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.010162171442061663,
+        0.10065353667286991
+      ]
+    },
+    {
+      "J_train": 0.9447718839693718,
+      "J_train_per_frequency": [
+        0.9447718839693718,
+        0.9467900618833163,
+        0.948647936928759
+      ],
+      "error_category": null,
+      "evaluation_number": 153,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.0171612361446023,
+        0.5849839326110668
+      ]
+    },
+    {
+      "J_train": 0.9348228796595189,
+      "J_train_per_frequency": [
+        0.9348228796595189,
+        0.9352564522669423,
+        0.9351974687593874
+      ],
+      "error_category": null,
+      "evaluation_number": 154,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.06577640004991869,
+        0.15684452117420733
+      ]
+    },
+    {
+      "J_train": 0.9052515646603758,
+      "J_train_per_frequency": [
+        0.9337408007634864,
+        0.9195071691591461,
+        0.9052515646603758
+      ],
+      "error_category": null,
+      "evaluation_number": 155,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.519395956536755,
+        0.9733234899422174
+      ]
+    },
+    {
+      "J_train": 0.9303716612918635,
+      "J_train_per_frequency": [
+        0.9462302746564698,
+        0.9382902988696542,
+        0.9303716612918635
+      ],
+      "error_category": null,
+      "evaluation_number": 156,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.4647638723254204,
+        0.7959450172493234
+      ]
+    },
+    {
+      "J_train": 0.9493203654762818,
+      "J_train_per_frequency": [
+        0.9508605231384827,
+        0.9509671030667767,
+        0.9493203654762818
+      ],
+      "error_category": null,
+      "evaluation_number": 157,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.31807132820540573,
+        0.5891352014978382
+      ]
+    },
+    {
+      "J_train": 0.8542043251062081,
+      "J_train_per_frequency": [
+        0.8974546035292237,
+        0.8755280807743002,
+        0.8542043251062081
+      ],
+      "error_category": null,
+      "evaluation_number": 158,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.9589302270209713,
+        0.9138858221122064
+      ]
+    },
+    {
+      "J_train": 0.946583721312494,
+      "J_train_per_frequency": [
+        0.9531491325157062,
+        0.9523899810332436,
+        0.946583721312494
+      ],
+      "error_category": null,
+      "evaluation_number": 159,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07056367694835869,
+        0.8829414708307013
+      ]
+    },
+    {
+      "J_train": 0.9503501989968062,
+      "J_train_per_frequency": [
+        0.9524185023042506,
+        0.9535610993319886,
+        0.9503501989968062
+      ],
+      "error_category": null,
+      "evaluation_number": 160,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.06056836531230492,
+        0.8279272022191435
+      ]
+    },
+    {
+      "J_train": 0.9425132131198105,
+      "J_train_per_frequency": [
+        0.9541922820406737,
+        0.9479465086716617,
+        0.9425132131198105
+      ],
+      "error_category": null,
+      "evaluation_number": 161,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.17600737826433033,
+        0.8572885331232101
+      ]
+    },
+    {
+      "J_train": 0.8405281157824012,
+      "J_train_per_frequency": [
+        0.8862352680940127,
+        0.8616630626921984,
+        0.8405281157824012
+      ],
+      "error_category": null,
+      "evaluation_number": 162,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.9901998050741867,
+        0.9736601127660833
+      ]
+    },
+    {
+      "J_train": 0.944286277933517,
+      "J_train_per_frequency": [
+        0.9520765706572696,
+        0.9503205699248932,
+        0.944286277933517
+      ],
+      "error_category": null,
+      "evaluation_number": 163,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.33388875291614384,
+        0.6911059452673767
+      ]
+    },
+    {
+      "J_train": 0.9319805658728809,
+      "J_train_per_frequency": [
+        0.9339950581191209,
+        0.9330204216937001,
+        0.9319805658728809
+      ],
+      "error_category": null,
+      "evaluation_number": 164,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.02827551462530037,
+        0.01958142383955419
+      ]
+    },
+    {
+      "J_train": 0.9467868290427982,
+      "J_train_per_frequency": [
+        0.9467868290427982,
+        0.9489958765470575,
+        0.9507009657820445
+      ],
+      "error_category": null,
+      "evaluation_number": 165,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.09552593690555655,
+        0.5913464851515529
+      ]
+    },
+    {
+      "J_train": 0.9484105589031127,
+      "J_train_per_frequency": [
+        0.9484105589031127,
+        0.9500751464630556,
+        0.9517415040570356
+      ],
+      "error_category": null,
+      "evaluation_number": 166,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07469579150157546,
+        0.6634811908852564
+      ]
+    },
+    {
+      "J_train": 0.9428467691308818,
+      "J_train_per_frequency": [
+        0.9428467691308818,
+        0.9441964387227146,
+        0.9455428452612622
+      ],
+      "error_category": null,
+      "evaluation_number": 167,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.11806002329103649,
+        0.44395573010224354
+      ]
+    },
+    {
+      "J_train": 0.9393926331320943,
+      "J_train_per_frequency": [
+        0.9393926331320943,
+        0.9409946733955322,
+        0.9415588149893831
+      ],
+      "error_category": null,
+      "evaluation_number": 168,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.21766013552669294,
+        0.2807209240272641
+      ]
+    },
+    {
+      "J_train": 0.9470232880846995,
+      "J_train_per_frequency": [
+        0.9470232880846995,
+        0.9493613278537503,
+        0.9508937688457613
+      ],
+      "error_category": null,
+      "evaluation_number": 169,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.00616313588259404,
+        0.6579293905815575
+      ]
+    },
+    {
+      "J_train": 0.9494107434833455,
+      "J_train_per_frequency": [
+        0.9526892249521901,
+        0.953154492912844,
+        0.9494107434833455
+      ],
+      "error_category": null,
+      "evaluation_number": 170,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.11920361063675955,
+        0.808465861115218
+      ]
+    },
+    {
+      "J_train": 0.9459367532341006,
+      "J_train_per_frequency": [
+        0.9533457034983461,
+        0.9502289328182922,
+        0.9459367532341006
+      ],
+      "error_category": null,
+      "evaluation_number": 171,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.2171987761484896,
+        0.7775563702452928
+      ]
+    },
+    {
+      "J_train": 0.950610589832232,
+      "J_train_per_frequency": [
+        0.950610589832232,
+        0.9519981216988401,
+        0.9525880452641202
+      ],
+      "error_category": null,
+      "evaluation_number": 172,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.09887273629904014,
+        0.7366450698464178
+      ]
+    },
+    {
+      "J_train": 0.9462186961058405,
+      "J_train_per_frequency": [
+        0.9533153931376065,
+        0.9504782277434404,
+        0.9462186961058405
+      ],
+      "error_category": null,
+      "evaluation_number": 173,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.20745136892828608,
+        0.7835800946340896
+      ]
+    },
+    {
+      "J_train": 0.9495349109144837,
+      "J_train_per_frequency": [
+        0.9495349109144837,
+        0.9513814574025146,
+        0.9510589881441819
+      ],
+      "error_category": null,
+      "evaluation_number": 174,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.28787040525270147,
+        0.5772732840265483
+      ]
+    },
+    {
+      "J_train": 0.9506497556215381,
+      "J_train_per_frequency": [
+        0.9506497556215381,
+        0.9521712800759116,
+        0.9527463409554706
+      ],
+      "error_category": null,
+      "evaluation_number": 175,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.026588383072521538,
+        0.7691976026579879
+      ]
+    },
+    {
+      "J_train": 0.9469518910105726,
+      "J_train_per_frequency": [
+        0.9469518910105726,
+        0.9493294781430789,
+        0.950901427354206
+      ],
+      "error_category": null,
+      "evaluation_number": 176,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.04145224069593545,
+        0.6313804085473149
+      ]
+    },
+    {
+      "J_train": 0.9470232880846995,
+      "J_train_per_frequency": [
+        0.9470232880846995,
+        0.9493613278537503,
+        0.9508937688457613
+      ],
+      "error_category": null,
+      "evaluation_number": 177,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.00616313588259404,
+        0.6579293905815575
+      ]
+    },
+    {
+      "J_train": 0.8890406482581565,
+      "J_train_per_frequency": [
+        0.9194472850986366,
+        0.9060493429048816,
+        0.8890406482581565
+      ],
+      "error_category": null,
+      "evaluation_number": 178,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.9840312675742091,
+        0.6290874838014133
+      ]
+    },
+    {
+      "J_train": 0.9053025054496291,
+      "J_train_per_frequency": [
+        0.9329145382367342,
+        0.9209050914340187,
+        0.9053025054496291
+      ],
+      "error_category": null,
+      "evaluation_number": 179,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.7037496492266655,
+        0.8062255264971059
+      ]
+    },
+    {
+      "J_train": 0.9344252060658131,
+      "J_train_per_frequency": [
+        0.9344252060658131,
+        0.9344884686555602,
+        0.9349345283776855
+      ],
+      "error_category": null,
+      "evaluation_number": 180,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.29111507812604653,
+        0.02871959170673999
+      ]
+    },
+    {
+      "J_train": 0.896676815186051,
+      "J_train_per_frequency": [
+        0.9284198662768818,
+        0.9128308242070894,
+        0.896676815186051
+      ],
+      "error_category": null,
+      "evaluation_number": 181,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.5898176298577438,
+        0.9799242948065512
+      ]
+    },
+    {
+      "J_train": 0.9076015366268672,
+      "J_train_per_frequency": [
+        0.9347766839040169,
+        0.921504219520742,
+        0.9076015366268672
+      ],
+      "error_category": null,
+      "evaluation_number": 182,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.5782168763689697,
+        0.9102357932715677
+      ]
+    },
+    {
+      "J_train": 0.9425422207005446,
+      "J_train_per_frequency": [
+        0.9537830170003491,
+        0.9485802159075974,
+        0.9425422207005446
+      ],
+      "error_category": null,
+      "evaluation_number": 183,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.08166221574356314,
+        0.9275636761449277
+      ]
+    },
+    {
+      "J_train": 0.9370794112059369,
+      "J_train_per_frequency": [
+        0.9509584685143558,
+        0.9446652837353554,
+        0.9370794112059369
+      ],
+      "error_category": null,
+      "evaluation_number": 184,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.3487709379114676,
+        0.7975069960049213
+      ]
+    },
+    {
+      "J_train": 0.9431542006303256,
+      "J_train_per_frequency": [
+        0.9431542006303256,
+        0.9449306811737156,
+        0.945988973772021
+      ],
+      "error_category": null,
+      "evaluation_number": 185,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1024570529407356,
+        0.4704346676589921
+      ]
+    },
+    {
+      "J_train": 0.9511267136597021,
+      "J_train_per_frequency": [
+        0.9511267136597021,
+        0.9530515232991774,
+        0.952071870911959
+      ],
+      "error_category": null,
+      "evaluation_number": 186,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.055259290311369114,
+        0.7968156544038991
+      ]
+    },
+    {
+      "J_train": 0.944120560097272,
+      "J_train_per_frequency": [
+        0.9541820327164771,
+        0.949550110855691,
+        0.944120560097272
+      ],
+      "error_category": null,
+      "evaluation_number": 187,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.13480288116261363,
+        0.870651206136771
+      ]
+    },
+    {
+      "J_train": 0.9078869278578976,
+      "J_train_per_frequency": [
+        0.9348228636782829,
+        0.921824960167482,
+        0.9078869278578976
+      ],
+      "error_category": null,
+      "evaluation_number": 188,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.5525003552337125,
+        0.9318534668515334
+      ]
+    },
+    {
+      "J_train": 0.9422184318649515,
+      "J_train_per_frequency": [
+        0.9518267264017056,
+        0.9487888439167865,
+        0.9422184318649515
+      ],
+      "error_category": null,
+      "evaluation_number": 189,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.3641026800284743,
+        0.7028234757890459
+      ]
+    },
+    {
+      "J_train": 0.948427179006824,
+      "J_train_per_frequency": [
+        0.948427179006824,
+        0.9494046948086451,
+        0.950181319266595
+      ],
+      "error_category": null,
+      "evaluation_number": 190,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.3206234508878997,
+        0.5013154924620914
+      ]
+    },
+    {
+      "J_train": 0.9505634701415832,
+      "J_train_per_frequency": [
+        0.9505634701415832,
+        0.9518555760536767,
+        0.9513149576510622
+      ],
+      "error_category": null,
+      "evaluation_number": 191,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.240426083634327,
+        0.6392385127546731
+      ]
+    },
+    {
+      "J_train": 0.9394519313896749,
+      "J_train_per_frequency": [
+        0.9538814708121917,
+        0.9458508942947641,
+        0.9394519313896749
+      ],
+      "error_category": null,
+      "evaluation_number": 192,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.17710032383911312,
+        0.8970453219843704
+      ]
+    },
+    {
+      "J_train": 0.9506982683879315,
+      "J_train_per_frequency": [
+        0.9506982683879315,
+        0.9517844352738366,
+        0.952408947200176
+      ],
+      "error_category": null,
+      "evaluation_number": 193,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07295669126324356,
+        0.7483051182935014
+      ]
+    },
+    {
+      "J_train": 0.8940154243436343,
+      "J_train_per_frequency": [
+        0.9263496139059041,
+        0.9113078526237431,
+        0.8940154243436343
+      ],
+      "error_category": null,
+      "evaluation_number": 194,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.6675444665675179,
+        0.931442197238264
+      ]
+    },
+    {
+      "J_train": 0.9509331518666646,
+      "J_train_per_frequency": [
+        0.951466101759142,
+        0.9534273853959689,
+        0.9509331518666646
+      ],
+      "error_category": null,
+      "evaluation_number": 195,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.018389232331009142,
+        0.8350685395806
+      ]
+    },
+    {
+      "J_train": 0.9368855364175885,
+      "J_train_per_frequency": [
+        0.9450909942642095,
+        0.9432797079254505,
+        0.9368855364175885
+      ],
+      "error_category": null,
+      "evaluation_number": 196,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.6682951327430108,
+        0.4733223840005869
+      ]
+    },
+    {
+      "J_train": 0.9469136335435427,
+      "J_train_per_frequency": [
+        0.9532798878002859,
+        0.9528820885599563,
+        0.9469136335435427
+      ],
+      "error_category": null,
+      "evaluation_number": 197,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.051398974312058365,
+        0.8900693110099923
+      ]
+    },
+    {
+      "J_train": 0.9065490559695744,
+      "J_train_per_frequency": [
+        0.934119163287234,
+        0.9207228446498978,
+        0.9065490559695744
+      ],
+      "error_category": null,
+      "evaluation_number": 198,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.5462012086063623,
+        0.9460081635250001
+      ]
+    },
+    {
+      "J_train": 0.9374873113410782,
+      "J_train_per_frequency": [
+        0.9374873113410782,
+        0.9389572430499173,
+        0.9395402335824576
+      ],
+      "error_category": null,
+      "evaluation_number": 199,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.046626219059040186,
+        0.3128953886616075
+      ]
+    },
+    {
+      "J_train": 0.950195198451257,
+      "J_train_per_frequency": [
+        0.950195198451257,
+        0.9519979070601704,
+        0.9523806948334823
+      ],
+      "error_category": null,
+      "evaluation_number": 200,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.15487125684740022,
+        0.6927096725557931
+      ]
+    },
+    {
+      "J_train": 0.947521859481801,
+      "J_train_per_frequency": [
+        0.9531046321073962,
+        0.9533248077029173,
+        0.947521859481801
+      ],
+      "error_category": null,
+      "evaluation_number": 201,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.0720871411440776,
+        0.865278734550426
+      ]
+    },
+    {
+      "J_train": 0.9219375629133642,
+      "J_train_per_frequency": [
+        0.9425923561161167,
+        0.9332122349221896,
+        0.9219375629133642
+      ],
+      "error_category": null,
+      "evaluation_number": 202,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.3808777681464589,
+        0.940770385350503
+      ]
+    },
+    {
+      "J_train": 0.9149351125942077,
+      "J_train_per_frequency": [
+        0.9364827463617669,
+        0.927304564290794,
+        0.9149351125942077
+      ],
+      "error_category": null,
+      "evaluation_number": 203,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.8151953151606143,
+        0.6062653436773281
+      ]
+    },
+    {
+      "J_train": 0.9421799068174985,
+      "J_train_per_frequency": [
+        0.9532971872246474,
+        0.949340782177364,
+        0.9421799068174985
+      ],
+      "error_category": null,
+      "evaluation_number": 204,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.03433829913410591,
+        0.9607841111305653
+      ]
+    },
+    {
+      "J_train": 0.9506866277746329,
+      "J_train_per_frequency": [
+        0.9506866277746329,
+        0.9524414367952433,
+        0.9527619004278127
+      ],
+      "error_category": null,
+      "evaluation_number": 205,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.10008974138339172,
+        0.7464420627709029
+      ]
+    },
+    {
+      "J_train": 0.9390556442208091,
+      "J_train_per_frequency": [
+        0.9518122482486148,
+        0.9470195791291363,
+        0.9390556442208091
+      ],
+      "error_category": null,
+      "evaluation_number": 206,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.34582450831935485,
+        0.7677764473023807
+      ]
+    },
+    {
+      "J_train": 0.9101301191221558,
+      "J_train_per_frequency": [
+        0.9350058351418555,
+        0.9242588907145777,
+        0.9101301191221558
+      ],
+      "error_category": null,
+      "evaluation_number": 207,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.7521706451661885,
+        0.7175400162178748
+      ]
+    },
+    {
+      "J_train": 0.9160532164085022,
+      "J_train_per_frequency": [
+        0.9387478814305952,
+        0.928461801499483,
+        0.9160532164085022
+      ],
+      "error_category": null,
+      "evaluation_number": 208,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.6861451996454021,
+        0.7321973931569161
+      ]
+    },
+    {
+      "J_train": 0.9357247159776793,
+      "J_train_per_frequency": [
+        0.9506291136229218,
+        0.9435008234270852,
+        0.9357247159776793
+      ],
+      "error_category": null,
+      "evaluation_number": 209,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.08612192736534524,
+        0.9964582983727042
+      ]
+    },
+    {
+      "J_train": 0.947994398976528,
+      "J_train_per_frequency": [
+        0.947994398976528,
+        0.949903860357603,
+        0.9512697554687102
+      ],
+      "error_category": null,
+      "evaluation_number": 210,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.06118263863027096,
+        0.6496222754820695
+      ]
+    },
+    {
+      "J_train": 0.9375098918795518,
+      "J_train_per_frequency": [
+        0.9375098918795518,
+        0.9387257374222421,
+        0.9395501764715851
+      ],
+      "error_category": null,
+      "evaluation_number": 211,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.04206626478116959,
+        0.3123502156172465
+      ]
+    },
+    {
+      "J_train": 0.9498963885921113,
+      "J_train_per_frequency": [
+        0.9498963885921113,
+        0.9509766759601105,
+        0.9517159156762169
+      ],
+      "error_category": null,
+      "evaluation_number": 212,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.16675413324727795,
+        0.6593629344812177
+      ]
+    },
+    {
+      "J_train": 0.9478281043426451,
+      "J_train_per_frequency": [
+        0.9478281043426451,
+        0.9503229796408839,
+        0.9512017957110566
+      ],
+      "error_category": null,
+      "evaluation_number": 213,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1785888936588202,
+        0.5878743767680135
+      ]
+    },
+    {
+      "J_train": 0.9509310937915394,
+      "J_train_per_frequency": [
+        0.9514767821294359,
+        0.9534052114273479,
+        0.9509310937915394
+      ],
+      "error_category": null,
+      "evaluation_number": 214,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.01659855540492572,
+        0.8358455820998643
+      ]
+    },
+    {
+      "J_train": 0.9505959571480118,
+      "J_train_per_frequency": [
+        0.9505959571480118,
+        0.9518774161048054,
+        0.9525189091971951
+      ],
+      "error_category": null,
+      "evaluation_number": 215,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.09729716816187772,
+        0.7351093405440696
+      ]
+    },
+    {
+      "J_train": 0.9490808502479814,
+      "J_train_per_frequency": [
+        0.9526323866042186,
+        0.9533023128043072,
+        0.9490808502479814
+      ],
+      "error_category": null,
+      "evaluation_number": 216,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.12685939269484842,
+        0.808064231503522
+      ]
+    },
+    {
+      "J_train": 0.9493662138955729,
+      "J_train_per_frequency": [
+        0.9526442262243348,
+        0.9539825268952606,
+        0.9493662138955729
+      ],
+      "error_category": null,
+      "evaluation_number": 217,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.0171612361446023,
+        0.8679830027545321
+      ]
+    },
+    {
+      "J_train": 0.9395411703445986,
+      "J_train_per_frequency": [
+        0.9536955859465134,
+        0.9460209688121134,
+        0.9395411703445986
+      ],
+      "error_category": null,
+      "evaluation_number": 218,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.20177110216158134,
+        0.8766663172985685
+      ]
+    },
+    {
+      "J_train": 0.936431147845494,
+      "J_train_per_frequency": [
+        0.9483972174091508,
+        0.9424941093500879,
+        0.936431147845494
+      ],
+      "error_category": null,
+      "evaluation_number": 219,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.519395956536755,
+        0.6684582365668872
+      ]
+    },
+    {
+      "J_train": 0.9489350323348449,
+      "J_train_per_frequency": [
+        0.9527713423824136,
+        0.9532824356467203,
+        0.9489350323348449
+      ],
+      "error_category": null,
+      "evaluation_number": 220,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.11007394918839791,
+        0.81937488862085
+      ]
+    },
+    {
+      "J_train": 0.9453059399645632,
+      "J_train_per_frequency": [
+        0.9525594190244928,
+        0.9512155177168518,
+        0.9453059399645632
+      ],
+      "error_category": null,
+      "evaluation_number": 221,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.31807132820540573,
+        0.683899552677758
+      ]
+    },
+    {
+      "J_train": 0.9278984735130149,
+      "J_train_per_frequency": [
+        0.9452120338308189,
+        0.9372858387742026,
+        0.9278984735130149
+      ],
+      "error_category": null,
+      "evaluation_number": 222,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.41251462986658494,
+        0.8602600905334337
+      ]
+    },
+    {
+      "J_train": 0.9350972772850178,
+      "J_train_per_frequency": [
+        0.9513437777831859,
+        0.9436964147453591,
+        0.9350972772850178
+      ],
+      "error_category": null,
+      "evaluation_number": 223,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1935787843600742,
+        0.9302018343445067
+      ]
+    },
+    {
+      "J_train": 0.9422893588986183,
+      "J_train_per_frequency": [
+        0.9542710648930782,
+        0.948094007824132,
+        0.9422893588986183
+      ],
+      "error_category": null,
+      "evaluation_number": 224,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.10976681252941489,
+        0.9085273519893869
+      ]
+    },
+    {
+      "J_train": 0.947209610968295,
+      "J_train_per_frequency": [
+        0.947209610968295,
+        0.9490554086553433,
+        0.9503848274409805
+      ],
+      "error_category": null,
+      "evaluation_number": 225,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1367276619275799,
+        0.5713890324941802
+      ]
+    },
+    {
+      "J_train": 0.9419165690683283,
+      "J_train_per_frequency": [
+        0.9419165690683283,
+        0.9430752222951344,
+        0.9450978128616808
+      ],
+      "error_category": null,
+      "evaluation_number": 226,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.15643358242731353,
+        0.3927877803798765
+      ]
+    },
+    {
+      "J_train": 0.9424734656294729,
+      "J_train_per_frequency": [
+        0.9516099339861677,
+        0.9487213474147652,
+        0.9424734656294729
+      ],
+      "error_category": null,
+      "evaluation_number": 227,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.38067818288254784,
+        0.6911059452673767
+      ]
+    },
+    {
+      "J_train": 0.9506482749740729,
+      "J_train_per_frequency": [
+        0.9506482749740729,
+        0.9524557548397348,
+        0.9526268646755417
+      ],
+      "error_category": null,
+      "evaluation_number": 228,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.10546762945186966,
+        0.7426347225996542
+      ]
+    },
+    {
+      "J_train": 0.9406194282061138,
+      "J_train_per_frequency": [
+        0.95364902564737,
+        0.9475550804292839,
+        0.9406194282061138
+      ],
+      "error_category": null,
+      "evaluation_number": 229,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.234281910929513,
+        0.8297629228274063
+      ]
+    },
+    {
+      "J_train": 0.9491041659395968,
+      "J_train_per_frequency": [
+        0.9491041659395968,
+        0.9511279254196856,
+        0.9518601329460862
+      ],
+      "error_category": null,
+      "evaluation_number": 230,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.11739122828671555,
+        0.6634811908852564
+      ]
+    },
+    {
+      "J_train": 0.943074171675742,
+      "J_train_per_frequency": [
+        0.9539474898431702,
+        0.9485611224805723,
+        0.943074171675742
+      ],
+      "error_category": null,
+      "evaluation_number": 231,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.17969859481282752,
+        0.8436034326260768
+      ]
+    },
+    {
+      "J_train": 0.9441996818592663,
+      "J_train_per_frequency": [
+        0.9539184875073657,
+        0.9497456215818889,
+        0.9441996818592663
+      ],
+      "error_category": null,
+      "evaluation_number": 232,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.15276474977865195,
+        0.8521585135955958
+      ]
+    },
+    {
+      "J_train": 0.9197428283739829,
+      "J_train_per_frequency": [
+        0.9415548045286118,
+        0.9314903987514148,
+        0.9197428283739829
+      ],
+      "error_category": null,
+      "evaluation_number": 233,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.3872677997913232,
+        0.9574050416413229
+      ]
+    },
+    {
+      "J_train": 0.9505238346002045,
+      "J_train_per_frequency": [
+        0.9505238346002045,
+        0.9522309644671056,
+        0.9528743768904803
+      ],
+      "error_category": null,
+      "evaluation_number": 234,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.017879590880039375,
+        0.7737775096170262
+      ]
+    },
+    {
+      "J_train": 0.9456040592103923,
+      "J_train_per_frequency": [
+        0.9533901236646857,
+        0.9501388828796202,
+        0.9456040592103923
+      ],
+      "error_category": null,
+      "evaluation_number": 235,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.22282981105726102,
+        0.7775563702452928
+      ]
+    },
+    {
+      "J_train": 0.949162953820346,
+      "J_train_per_frequency": [
+        0.949162953820346,
+        0.9511133423567781,
+        0.9527520378271068
+      ],
+      "error_category": null,
+      "evaluation_number": 236,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.010305744987572307,
+        0.7366450698464178
+      ]
+    },
+    {
+      "J_train": 0.9451570670074477,
+      "J_train_per_frequency": [
+        0.9534191649261705,
+        0.9496834001259669,
+        0.9451570670074477
+      ],
+      "error_category": null,
+      "evaluation_number": 237,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.20745136892828608,
+        0.8005014095028515
+      ]
+    },
+    {
+      "J_train": 0.9476463530749479,
+      "J_train_per_frequency": [
+        0.9531480448388417,
+        0.9534838420530529,
+        0.9476463530749479
+      ],
+      "error_category": null,
+      "evaluation_number": 238,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.06690524183564295,
+        0.8670849174238879
+      ]
+    },
+    {
+      "J_train": 0.9470815650216764,
+      "J_train_per_frequency": [
+        0.9527763613709626,
+        0.9516853860105954,
+        0.9470815650216764
+      ],
+      "error_category": null,
+      "evaluation_number": 239,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.2034227220896937,
+        0.7691976026579879
+      ]
+    },
+    {
+      "J_train": 0.9406548159125073,
+      "J_train_per_frequency": [
+        0.9535591294722381,
+        0.9474461306275881,
+        0.9406548159125073
+      ],
+      "error_category": null,
+      "evaluation_number": 240,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.24217208281299785,
+        0.82379367760846
+      ]
+    },
+    {
+      "J_train": 0.9507487538366319,
+      "J_train_per_frequency": [
+        0.9507487538366319,
+        0.9528188894603582,
+        0.9521468545941842
+      ],
+      "error_category": null,
+      "evaluation_number": 241,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.11645966879205127,
+        0.7439507120626738
+      ]
+    },
+    {
+      "J_train": 0.9492929928605098,
+      "J_train_per_frequency": [
+        0.9492929928605098,
+        0.9514453795954013,
+        0.9522300230640978
+      ],
+      "error_category": null,
+      "evaluation_number": 242,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.08424131408440005,
+        0.6946796859067945
+      ]
+    },
+    {
+      "J_train": 0.9481484299492688,
+      "J_train_per_frequency": [
+        0.9534250315589475,
+        0.9536850598214475,
+        0.9481484299492688
+      ],
+      "error_category": null,
+      "evaluation_number": 243,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.02827551462530037,
+        0.8848428237834014
+      ]
+    },
+    {
+      "J_train": 0.9485919649875924,
+      "J_train_per_frequency": [
+        0.9485919649875924,
+        0.9507758688913246,
+        0.9522582980025611
+      ],
+      "error_category": null,
+      "evaluation_number": 244,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.0799405982722668,
+        0.6730047688611356
+      ]
+    },
+    {
+      "J_train": 0.9498433393681218,
+      "J_train_per_frequency": [
+        0.9498433393681218,
+        0.9521713216246365,
+        0.9530328401310767
+      ],
+      "error_category": null,
+      "evaluation_number": 245,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.010668679041981266,
+        0.7664265961916634
+      ]
+    },
+    {
+      "J_train": 0.9481637957106774,
+      "J_train_per_frequency": [
+        0.9481637957106774,
+        0.9499481356401631,
+        0.9511326330356763
+      ],
+      "error_category": null,
+      "evaluation_number": 246,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07425582675010078,
+        0.6503713706229974
+      ]
+    },
+    {
+      "J_train": 0.9466628900412051,
+      "J_train_per_frequency": [
+        0.953098076031469,
+        0.9524219880559791,
+        0.9466628900412051
+      ],
+      "error_category": null,
+      "evaluation_number": 247,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.09158669431592414,
+        0.8650257892218687
+      ]
+    },
+    {
+      "J_train": 0.9481883776719494,
+      "J_train_per_frequency": [
+        0.9481883776719494,
+        0.9506634152879658,
+        0.9516980656507403
+      ],
+      "error_category": null,
+      "evaluation_number": 248,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.13307297759923858,
+        0.627380205924833
+      ]
+    },
+    {
+      "J_train": 0.9445012729290547,
+      "J_train_per_frequency": [
+        0.954148420191916,
+        0.9501306511294073,
+        0.9445012729290547
+      ],
+      "error_category": null,
+      "evaluation_number": 249,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.09469630583353084,
+        0.894795380870018
+      ]
+    },
+    {
+      "J_train": 0.9497742214663656,
+      "J_train_per_frequency": [
+        0.9497742214663656,
+        0.951279754958791,
+        0.9518188270408805
+      ],
+      "error_category": null,
+      "evaluation_number": 250,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.19313513069698618,
+        0.6452012820297914
+      ]
+    },
+    {
+      "J_train": 0.9488094233796808,
+      "J_train_per_frequency": [
+        0.9532040472979335,
+        0.9537168529151676,
+        0.9488094233796808
+      ],
+      "error_category": null,
+      "evaluation_number": 251,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.03436063384995891,
+        0.8691169372539098
+      ]
+    },
+    {
+      "J_train": 0.9418469217822282,
+      "J_train_per_frequency": [
+        0.9540136790665961,
+        0.9476454168796978,
+        0.9418469217822282
+      ],
+      "error_category": null,
+      "evaluation_number": 252,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.18906898140290995,
+        0.8546313656645907
+      ]
+    },
+    {
+      "J_train": 0.9328107256074034,
+      "J_train_per_frequency": [
+        0.9494555295574244,
+        0.9420542829855852,
+        0.9328107256074034
+      ],
+      "error_category": null,
+      "evaluation_number": 253,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1300140161594342,
+        0.9981521699566154
+      ]
+    },
+    {
+      "J_train": 0.9315808045572211,
+      "J_train_per_frequency": [
+        0.9475358289053265,
+        0.9408542437996271,
+        0.9315808045572211
+      ],
+      "error_category": null,
+      "evaluation_number": 254,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.3206234508878997,
+        0.88972565364802
+      ]
+    },
+    {
+      "J_train": 0.9487902752488482,
+      "J_train_per_frequency": [
+        0.9523975817602292,
+        0.9524977917104682,
+        0.9487902752488482
+      ],
+      "error_category": null,
+      "evaluation_number": 255,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1539264341818038,
+        0.788383244582733
+      ]
+    },
+    {
+      "J_train": 0.9396455990712235,
+      "J_train_per_frequency": [
+        0.9396455990712235,
+        0.9405787398530736,
+        0.9423372998277334
+      ],
+      "error_category": null,
+      "evaluation_number": 256,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1078734161297491,
+        0.3537942517488506
+      ]
+    },
+    {
+      "J_train": 0.9220861646041547,
+      "J_train_per_frequency": [
+        0.9372940426707584,
+        0.9323828183558135,
+        0.9220861646041547
+      ],
+      "error_category": null,
+      "evaluation_number": 257,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.8606792839243603,
+        0.4638421674337928
+      ]
+    },
+    {
+      "J_train": 0.9505247642929047,
+      "J_train_per_frequency": [
+        0.9515959495484729,
+        0.9519029486111726,
+        0.9505247642929047
+      ],
+      "error_category": null,
+      "evaluation_number": 258,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.22562876990460384,
+        0.6771259701345116
+      ]
+    },
+    {
+      "J_train": 0.947926379650981,
+      "J_train_per_frequency": [
+        0.9530841983216852,
+        0.9535848851329096,
+        0.947926379650981
+      ],
+      "error_category": null,
+      "evaluation_number": 259,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.073800257039633,
+        0.855835497224743
+      ]
+    },
+    {
+      "J_train": 0.9472735844230324,
+      "J_train_per_frequency": [
+        0.9524900703892558,
+        0.9516390402900919,
+        0.9472735844230324
+      ],
+      "error_category": null,
+      "evaluation_number": 260,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.24670875357501787,
+        0.7275303360511316
+      ]
+    },
+    {
+      "J_train": 0.9474714360904494,
+      "J_train_per_frequency": [
+        0.9518223614212021,
+        0.952512412745843,
+        0.9474714360904494
+      ],
+      "error_category": null,
+      "evaluation_number": 261,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.2613036863701045,
+        0.6968993869522819
+      ]
+    },
+    {
+      "J_train": 0.9435451266720977,
+      "J_train_per_frequency": [
+        0.9543477831062539,
+        0.9495535947137491,
+        0.9435451266720977
+      ],
+      "error_category": null,
+      "evaluation_number": 262,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.08191847749549197,
+        0.9110718684174067
+      ]
+    },
+    {
+      "J_train": 0.9488346806204753,
+      "J_train_per_frequency": [
+        0.9488346806204753,
+        0.9508238420040396,
+        0.9524441899919595
+      ],
+      "error_category": null,
+      "evaluation_number": 263,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.046626219059040186,
+        0.7013307899396846
+      ]
+    },
+    {
+      "J_train": 0.948819792211963,
+      "J_train_per_frequency": [
+        0.948819792211963,
+        0.9513926820542288,
+        0.9523798234702476
+      ],
+      "error_category": null,
+      "evaluation_number": 264,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07207107563508297,
+        0.6927096725557931
+      ]
+    },
+    {
+      "J_train": 0.9505344083404774,
+      "J_train_per_frequency": [
+        0.9505344083404774,
+        0.9523996044829784,
+        0.9520982006161762
+      ],
+      "error_category": null,
+      "evaluation_number": 265,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.18458911500810593,
+        0.6836406416621067
+      ]
+    },
+    {
+      "J_train": 0.9511548718847879,
+      "J_train_per_frequency": [
+        0.9511548718847879,
+        0.9528095727493162,
+        0.9521871737046891
+      ],
+      "error_category": null,
+      "evaluation_number": 266,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.04629149766658369,
+        0.7975524870707886
+      ]
+    },
+    {
+      "J_train": 0.948842717772982,
+      "J_train_per_frequency": [
+        0.948842717772982,
+        0.9511331842005636,
+        0.952517269097978
+      ],
+      "error_category": null,
+      "evaluation_number": 267,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.057525372736255465,
+        0.6981915646776337
+      ]
+    },
+    {
+      "J_train": 0.9512656393566702,
+      "J_train_per_frequency": [
+        0.9512656393566702,
+        0.9530756674777977,
+        0.9518660651605347
+      ],
+      "error_category": null,
+      "evaluation_number": 268,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1149029851758882,
+        0.7567477595293894
+      ]
+    },
+    {
+      "J_train": 0.9477336875126959,
+      "J_train_per_frequency": [
+        0.9532128324772993,
+        0.9536480689535375,
+        0.9477336875126959
+      ],
+      "error_category": null,
+      "evaluation_number": 269,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.05897452672148501,
+        0.8716034448859318
+      ]
+    },
+    {
+      "J_train": 0.9502478633957862,
+      "J_train_per_frequency": [
+        0.9502478633957862,
+        0.9514765122036,
+        0.9518351049004353
+      ],
+      "error_category": null,
+      "evaluation_number": 270,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.10088998847278935,
+        0.705664302183235
+      ]
+    },
+    {
+      "J_train": 0.9479292969597282,
+      "J_train_per_frequency": [
+        0.9534767002969553,
+        0.9539278923924386,
+        0.9479292969597282
+      ],
+      "error_category": null,
+      "evaluation_number": 271,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.00992719982044421,
+        0.8955316685107778
+      ]
+    },
+    {
+      "J_train": 0.948547732083452,
+      "J_train_per_frequency": [
+        0.9532152431244824,
+        0.9539527400614829,
+        0.948547732083452
+      ],
+      "error_category": null,
+      "evaluation_number": 272,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.012701379764522902,
+        0.8862165190110946
+      ]
+    },
+    {
+      "J_train": 0.9487024877743867,
+      "J_train_per_frequency": [
+        0.9487024877743867,
+        0.9505678005579014,
+        0.9522245700193119
+      ],
+      "error_category": null,
+      "evaluation_number": 273,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.05544820680609186,
+        0.6893611952533608
+      ]
+    },
+    {
+      "J_train": 0.9483781415847872,
+      "J_train_per_frequency": [
+        0.9483781415847872,
+        0.9506324986314468,
+        0.9519879805928918
+      ],
+      "error_category": null,
+      "evaluation_number": 274,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.10512100472807184,
+        0.6496222754820695
+      ]
+    },
+    {
+      "J_train": 0.9285566962062523,
+      "J_train_per_frequency": [
+        0.9451636482682548,
+        0.9374510977531004,
+        0.9285566962062523
+      ],
+      "error_category": null,
+      "evaluation_number": 275,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.445759674559964,
+        0.8321063033018015
+      ]
+    },
+    {
+      "J_train": 0.9468448728664045,
+      "J_train_per_frequency": [
+        0.9531178432378707,
+        0.9515118426810665,
+        0.9468448728664045
+      ],
+      "error_category": null,
+      "evaluation_number": 276,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.15280910995344943,
+        0.8181547532028972
+      ]
+    },
+    {
+      "J_train": 0.9499085510852436,
+      "J_train_per_frequency": [
+        0.9499085510852436,
+        0.9514938615727077,
+        0.9520800234936101
+      ],
+      "error_category": null,
+      "evaluation_number": 277,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.09130620088254154,
+        0.7009124473764896
+      ]
+    },
+    {
+      "J_train": 0.899634762307608,
+      "J_train_per_frequency": [
+        0.9299763373457696,
+        0.9157955655747652,
+        0.899634762307608
+      ],
+      "error_category": null,
+      "evaluation_number": 278,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.6355125042870439,
+        0.9193304964623275
+      ]
+    },
+    {
+      "J_train": 0.9501989175237925,
+      "J_train_per_frequency": [
+        0.9501989175237925,
+        0.9518405697335017,
+        0.9524537254570208
+      ],
+      "error_category": null,
+      "evaluation_number": 279,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.056887158782880864,
+        0.7351093405440696
+      ]
+    },
+    {
+      "J_train": 0.9493260139336562,
+      "J_train_per_frequency": [
+        0.9493260139336562,
+        0.9505578493583099,
+        0.9509802112340012
+      ],
+      "error_category": null,
+      "evaluation_number": 280,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1870956964410072,
+        0.6111934787561427
+      ]
+    },
+    {
+      "J_train": 0.9429299438424212,
+      "J_train_per_frequency": [
+        0.9541743151115035,
+        0.9488471050753334,
+        0.9429299438424212
+      ],
+      "error_category": null,
+      "evaluation_number": 281,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.08317693080495858,
+        0.9202248917855465
+      ]
+    },
+    {
+      "J_train": 0.90533099256496,
+      "J_train_per_frequency": [
+        0.9322225696760068,
+        0.9209420884689571,
+        0.90533099256496
+      ],
+      "error_category": null,
+      "evaluation_number": 282,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.7394179536939077,
+        0.7713587571653239
+      ]
+    },
+    {
+      "J_train": 0.918922430492603,
+      "J_train_per_frequency": [
+        0.9405874839340023,
+        0.9299047117697664,
+        0.918922430492603
+      ],
+      "error_category": null,
+      "evaluation_number": 283,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.519395956536755,
+        0.8646172486675823
+      ]
+    },
+    {
+      "J_train": 0.948919243095128,
+      "J_train_per_frequency": [
+        0.9527716334864225,
+        0.953287793862619,
+        0.948919243095128
+      ],
+      "error_category": null,
+      "evaluation_number": 284,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.11007394918839791,
+        0.819556585198898
+      ]
+    },
+    {
+      "J_train": 0.8852554123331395,
+      "J_train_per_frequency": [
+        0.919945579496146,
+        0.903579415566889,
+        0.8852554123331395
+      ],
+      "error_category": null,
+      "evaluation_number": 285,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.780342895485938,
+        0.8898630251763905
+      ]
+    },
+    {
+      "J_train": 0.9505475569574208,
+      "J_train_per_frequency": [
+        0.9505475569574208,
+        0.9516727409779703,
+        0.9523881852423736
+      ],
+      "error_category": null,
+      "evaluation_number": 286,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.09757665931392956,
+        0.7302778182418578
+      ]
+    },
+    {
+      "J_train": 0.9504961602109023,
+      "J_train_per_frequency": [
+        0.9518356408381912,
+        0.9520356062796035,
+        0.9504961602109023
+      ],
+      "error_category": null,
+      "evaluation_number": 287,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.20795209844957463,
+        0.6997607738667972
+      ]
+    },
+    {
+      "J_train": 0.9511123319032303,
+      "J_train_per_frequency": [
+        0.9519726710120817,
+        0.9534568908000581,
+        0.9511123319032303
+      ],
+      "error_category": null,
+      "evaluation_number": 288,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07421323229797466,
+        0.8060950089265587
+      ]
+    },
+    {
+      "J_train": 0.9426748950416056,
+      "J_train_per_frequency": [
+        0.9536829299582565,
+        0.9484326786999882,
+        0.9426748950416056
+      ],
+      "error_category": null,
+      "evaluation_number": 289,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.21788011790243034,
+        0.820267441789565
+      ]
+    },
+    {
+      "J_train": 0.9218625514827951,
+      "J_train_per_frequency": [
+        0.9420419553736498,
+        0.9321256857362766,
+        0.9218625514827951
+      ],
+      "error_category": null,
+      "evaluation_number": 290,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.5566376154678856,
+        0.8046306665469409
+      ]
+    },
+    {
+      "J_train": 0.927155797275992,
+      "J_train_per_frequency": [
+        0.9453321366214086,
+        0.9377122635575672,
+        0.927155797275992
+      ],
+      "error_category": null,
+      "evaluation_number": 291,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.33388875291614384,
+        0.9238403394501207
+      ]
+    },
+    {
+      "J_train": 0.9514786498819576,
+      "J_train_per_frequency": [
+        0.9515117449717061,
+        0.9529223722790333,
+        0.9514786498819576
+      ],
+      "error_category": null,
+      "evaluation_number": 292,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.0005468055066266131,
+        0.8362146932056
+      ]
+    },
+    {
+      "J_train": 0.9507408518643312,
+      "J_train_per_frequency": [
+        0.9507408518643312,
+        0.9525580017483307,
+        0.9526934697390447
+      ],
+      "error_category": null,
+      "evaluation_number": 293,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.09552593690555655,
+        0.7529444526845764
+      ]
+    },
+    {
+      "J_train": 0.9506378775633492,
+      "J_train_per_frequency": [
+        0.9506378775633492,
+        0.9521320060976548,
+        0.9516772144810839
+      ],
+      "error_category": null,
+      "evaluation_number": 294,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.21244162771445751,
+        0.6634811908852564
+      ]
+    },
+    {
+      "J_train": 0.9396135209166155,
+      "J_train_per_frequency": [
+        0.9517686870989024,
+        0.9474939772034893,
+        0.9396135209166155
+      ],
+      "error_category": null,
+      "evaluation_number": 295,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.02508192564981504,
+        0.992933473908397
+      ]
+    },
+    {
+      "J_train": 0.9499919357972355,
+      "J_train_per_frequency": [
+        0.9526910300592254,
+        0.953428888989951,
+        0.9499919357972355
+      ],
+      "error_category": null,
+      "evaluation_number": 296,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.0696210134710028,
+        0.827855929867493
+      ]
+    },
+    {
+      "J_train": 0.951246331211745,
+      "J_train_per_frequency": [
+        0.951246331211745,
+        0.9533434915756042,
+        0.9514648124889911
+      ],
+      "error_category": null,
+      "evaluation_number": 297,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.045044691279760796,
+        0.8124996519890568
+      ]
+    },
+    {
+      "J_train": 0.9509245283288463,
+      "J_train_per_frequency": [
+        0.9509245283288463,
+        0.9520579401844811,
+        0.9525927756246815
+      ],
+      "error_category": null,
+      "evaluation_number": 298,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.04556593353123928,
+        0.7737775096170262
+      ]
+    },
+    {
+      "J_train": 0.9511724469303047,
+      "J_train_per_frequency": [
+        0.9511724469303047,
+        0.9520553665137212,
+        0.9512492297248645
+      ],
+      "error_category": null,
+      "evaluation_number": 299,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.2171987761484896,
+        0.6726509087597607
+      ]
+    },
+    {
+      "J_train": 0.9492940985565753,
+      "J_train_per_frequency": [
+        0.9527479584762916,
+        0.9540243351870975,
+        0.9492940985565753
+      ],
+      "error_category": null,
+      "evaluation_number": 300,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.012101970279485008,
+        0.8745812454159557
+      ]
+    },
+    {
+      "J_train": 0.9508541033082093,
+      "J_train_per_frequency": [
+        0.9508541033082093,
+        0.9528451592613135,
+        0.9524584799699303
+      ],
+      "error_category": null,
+      "evaluation_number": 301,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.08654504186335865,
+        0.7673673716802493
+      ]
+    },
+    {
+      "J_train": 0.93531545629059,
+      "J_train_per_frequency": [
+        0.9514417347162684,
+        0.9444632651874292,
+        0.93531545629059
+      ],
+      "error_category": null,
+      "evaluation_number": 302,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.28787040525270147,
+        0.8560991289467028
+      ]
+    },
+    {
+      "J_train": 0.9494118039249742,
+      "J_train_per_frequency": [
+        0.9494118039249742,
+        0.9519466681481754,
+        0.9528739810594241
+      ],
+      "error_category": null,
+      "evaluation_number": 303,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.026588383072521538,
+        0.7450444491801651
+      ]
+    },
+    {
+      "J_train": 0.9506536810356323,
+      "J_train_per_frequency": [
+        0.9516760779396238,
+        0.9537486021026286,
+        0.9506536810356323
+      ],
+      "error_category": null,
+      "evaluation_number": 304,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.023934654690869916,
+        0.8398762516711075
+      ]
+    },
+    {
+      "J_train": 0.9505271406018336,
+      "J_train_per_frequency": [
+        0.9505271406018336,
+        0.9522351181032945,
+        0.9526633515785605
+      ],
+      "error_category": null,
+      "evaluation_number": 305,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.11645966879205127,
+        0.7285309845147272
+      ]
+    },
+    {
+      "J_train": 0.9500937081252169,
+      "J_train_per_frequency": [
+        0.9500937081252169,
+        0.9512362462545129,
+        0.951623558764942
+      ],
+      "error_category": null,
+      "evaluation_number": 306,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1263324053513908,
+        0.6857616334297143
+      ]
+    },
+    {
+      "J_train": 0.951076088589057,
+      "J_train_per_frequency": [
+        0.951076088589057,
+        0.9526729773108424,
+        0.9519256123539248
+      ],
+      "error_category": null,
+      "evaluation_number": 307,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1566913874487853,
+        0.7186256997083547
+      ]
+    },
+    {
+      "J_train": 0.9510910861299178,
+      "J_train_per_frequency": [
+        0.9510910861299178,
+        0.952190647877132,
+        0.9528309816070658
+      ],
+      "error_category": null,
+      "evaluation_number": 308,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.032146844714151634,
+        0.7910133164434947
+      ]
+    },
+    {
+      "J_train": 0.9508803605076485,
+      "J_train_per_frequency": [
+        0.9508803605076485,
+        0.9521377991720676,
+        0.9527330849648605
+      ],
+      "error_category": null,
+      "evaluation_number": 309,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.06546388697846889,
+        0.7664265961916634
+      ]
+    },
+    {
+      "J_train": 0.9513337402433364,
+      "J_train_per_frequency": [
+        0.9514532217061121,
+        0.952266292601813,
+        0.9513337402433364
+      ],
+      "error_category": null,
+      "evaluation_number": 310,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1944139182827912,
+        0.6977594235891991
+      ]
+    },
+    {
+      "J_train": 0.9512918817349981,
+      "J_train_per_frequency": [
+        0.9520494238783317,
+        0.952722810876583,
+        0.9512918817349981
+      ],
+      "error_category": null,
+      "evaluation_number": 311,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1443814034234423,
+        0.7524932339184438
+      ]
+    },
+    {
+      "J_train": 0.951017846029567,
+      "J_train_per_frequency": [
+        0.951017846029567,
+        0.9525638113307396,
+        0.9525778660684348
+      ],
+      "error_category": null,
+      "evaluation_number": 312,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.05863304187987589,
+        0.7818541370072699
+      ]
+    },
+    {
+      "J_train": 0.9506936049356133,
+      "J_train_per_frequency": [
+        0.9506936049356133,
+        0.9527832167735512,
+        0.9521725566014906
+      ],
+      "error_category": null,
+      "evaluation_number": 313,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.11344574321774548,
+        0.745229004733033
+      ]
+    },
+    {
+      "J_train": 0.9505518261868217,
+      "J_train_per_frequency": [
+        0.9505518261868217,
+        0.9521212767447788,
+        0.9526209536870494
+      ],
+      "error_category": null,
+      "evaluation_number": 314,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1103105140020515,
+        0.7305463193003489
+      ]
+    },
+    {
+      "J_train": 0.9462381597230858,
+      "J_train_per_frequency": [
+        0.9533566013128737,
+        0.9519592313727707,
+        0.9462381597230858
+      ],
+      "error_category": null,
+      "evaluation_number": 315,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.09571102482544463,
+        0.8691169372539098
+      ]
+    },
+    {
+      "J_train": 0.9447073671602806,
+      "J_train_per_frequency": [
+        0.9540219218969114,
+        0.9502014967860226,
+        0.9447073671602806
+      ],
+      "error_category": null,
+      "evaluation_number": 316,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.13340221138552,
+        0.8622083957403794
+      ]
+    },
+    {
+      "J_train": 0.950173416017718,
+      "J_train_per_frequency": [
+        0.950173416017718,
+        0.9513348314444334,
+        0.9516843561167164
+      ],
+      "error_category": null,
+      "evaluation_number": 317,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.11638470660683697,
+        0.6948804808780551
+      ]
+    },
+    {
+      "J_train": 0.9487160615555678,
+      "J_train_per_frequency": [
+        0.9532616034311612,
+        0.9537453637420906,
+        0.9487160615555678
+      ],
+      "error_category": null,
+      "evaluation_number": 318,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.030658797064566146,
+        0.8735664758955486
+      ]
+    },
+    {
+      "J_train": 0.9509084388652528,
+      "J_train_per_frequency": [
+        0.9516526982335729,
+        0.9536908841213146,
+        0.9509084388652528
+      ],
+      "error_category": null,
+      "evaluation_number": 319,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.04038152953938051,
+        0.8259648746117487
+      ]
+    },
+    {
+      "J_train": 0.9506247414887571,
+      "J_train_per_frequency": [
+        0.9506247414887571,
+        0.9527169552274262,
+        0.9522024279618909
+      ],
+      "error_category": null,
+      "evaluation_number": 320,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1189425770139595,
+        0.7392387621803209
+      ]
+    },
+    {
+      "J_train": 0.9475015473423313,
+      "J_train_per_frequency": [
+        0.952906839042795,
+        0.9516776582781097,
+        0.9475015473423313
+      ],
+      "error_category": null,
+      "evaluation_number": 321,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.17087659095906138,
+        0.7980128866620362
+      ]
+    },
+    {
+      "J_train": 0.9300383334930572,
+      "J_train_per_frequency": [
+        0.9486655221796605,
+        0.9402483145687722,
+        0.9300383334930572
+      ],
+      "error_category": null,
+      "evaluation_number": 322,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.22562876990460384,
+        0.9659133835065884
+      ]
+    },
+    {
+      "J_train": 0.9493458890013836,
+      "J_train_per_frequency": [
+        0.9493458890013836,
+        0.9519630430532693,
+        0.9529659647476741
+      ],
+      "error_category": null,
+      "evaluation_number": 323,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.018389232331009142,
+        0.7481163549212414
+      ]
+    },
+    {
+      "J_train": 0.9509127760277649,
+      "J_train_per_frequency": [
+        0.9509127760277649,
+        0.9529753697499522,
+        0.9520641477885343
+      ],
+      "error_category": null,
+      "evaluation_number": 324,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.10371261752996941,
+        0.7579521316197683
+      ]
+    },
+    {
+      "J_train": 0.9511201380969276,
+      "J_train_per_frequency": [
+        0.9520045931214154,
+        0.9535135489862913,
+        0.9511201380969276
+      ],
+      "error_category": null,
+      "evaluation_number": 325,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.06833335241378602,
+        0.8115678192155544
+      ]
+    },
+    {
+      "J_train": 0.9369854126067847,
+      "J_train_per_frequency": [
+        0.9369854126067847,
+        0.9374945463687915,
+        0.9381045900480558
+      ],
+      "error_category": null,
+      "evaluation_number": 326,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.05147122482061972,
+        0.2605301961302757
+      ]
+    },
+    {
+      "J_train": 0.9509363114054545,
+      "J_train_per_frequency": [
+        0.9509363114054545,
+        0.9530197834525548,
+        0.9520431947159532
+      ],
+      "error_category": null,
+      "evaluation_number": 327,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.09257294672312899,
+        0.7675798845652733
+      ]
+    },
+    {
+      "J_train": 0.9296188281910227,
+      "J_train_per_frequency": [
+        0.9455582412993071,
+        0.9388595276890568,
+        0.9296188281910227
+      ],
+      "error_category": null,
+      "evaluation_number": 328,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.3629838438039348,
+        0.8836916434943916
+      ]
+    },
+    {
+      "J_train": 0.9435169083941777,
+      "J_train_per_frequency": [
+        0.9537685524399467,
+        0.9487703737571783,
+        0.9435169083941777
+      ],
+      "error_category": null,
+      "evaluation_number": 329,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.18458911500810593,
+        0.8336627883134927
+      ]
+    },
+    {
+      "J_train": 0.9514014849768804,
+      "J_train_per_frequency": [
+        0.9514014849768804,
+        0.9533004519923022,
+        0.9516842660480291
+      ],
+      "error_category": null,
+      "evaluation_number": 330,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.09139172025342357,
+        0.7788864440736858
+      ]
+    },
+    {
+      "J_train": 0.9487094682858627,
+      "J_train_per_frequency": [
+        0.9487094682858627,
+        0.9504492323300923,
+        0.9519373372235931
+      ],
+      "error_category": null,
+      "evaluation_number": 331,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.03613171465161269,
+        0.6981915646776337
+      ]
+    },
+    {
+      "J_train": 0.9514287041788342,
+      "J_train_per_frequency": [
+        0.9514287041788342,
+        0.9530292574991208,
+        0.9517584176763206
+      ],
+      "error_category": null,
+      "evaluation_number": 332,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.11959814832602578,
+        0.7567477595293894
+      ]
+    },
+    {
+      "J_train": 0.9482148936037819,
+      "J_train_per_frequency": [
+        0.9531357014835715,
+        0.9534333514816192,
+        0.9482148936037819
+      ],
+      "error_category": null,
+      "evaluation_number": 333,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.06601318960924424,
+        0.8565223448385895
+      ]
+    },
+    {
+      "J_train": 0.9489225681428944,
+      "J_train_per_frequency": [
+        0.9489225681428944,
+        0.9513043853190162,
+        0.9525813409647159
+      ],
+      "error_category": null,
+      "evaluation_number": 334,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.05243686381499457,
+        0.705664302183235
+      ]
+    },
+    {
+      "J_train": 0.949774449240841,
+      "J_train_per_frequency": [
+        0.9519705646694505,
+        0.954025134436643,
+        0.949774449240841
+      ],
+      "error_category": null,
+      "evaluation_number": 335,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.0014639193379860638,
+        0.8647349367454351
+      ]
+    },
+    {
+      "J_train": 0.9038431285461783,
+      "J_train_per_frequency": [
+        0.9318667622441101,
+        0.9188127202113148,
+        0.9038431285461783
+      ],
+      "error_category": null,
+      "evaluation_number": 336,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.657756877208296,
+        0.8710675051805764
+      ]
+    },
+    {
+      "J_train": 0.9486609821891809,
+      "J_train_per_frequency": [
+        0.9486609821891809,
+        0.9503462701506317,
+        0.9520150106841009
+      ],
+      "error_category": null,
+      "evaluation_number": 337,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.04941936393951368,
+        0.6893611952533608
+      ]
+    },
+    {
+      "J_train": 0.9492101333389007,
+      "J_train_per_frequency": [
+        0.9526822044812678,
+        0.9541420438247079,
+        0.9492101333389007
+      ],
+      "error_category": null,
+      "evaluation_number": 338,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.0009616874211123561,
+        0.8818082963134062
+      ]
+    },
+    {
+      "J_train": 0.9515191267306864,
+      "J_train_per_frequency": [
+        0.9515191267306864,
+        0.9529949382197251,
+        0.9516935309226884
+      ],
+      "error_category": null,
+      "evaluation_number": 339,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.12282870240267818,
+        0.7562949020478994
+      ]
+    },
+    {
+      "J_train": 0.9497201462564665,
+      "J_train_per_frequency": [
+        0.9497201462564665,
+        0.951343068567746,
+        0.9518237380302863
+      ],
+      "error_category": null,
+      "evaluation_number": 340,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.202122092940074,
+        0.6396413427138998
+      ]
+    },
+    {
+      "J_train": 0.9476318755959615,
+      "J_train_per_frequency": [
+        0.9476318755959615,
+        0.949532687497586,
+        0.9509101701492796
+      ],
+      "error_category": null,
+      "evaluation_number": 341,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.09130620088254154,
+        0.6162593258280247
+      ]
+    },
+    {
+      "J_train": 0.9353971553320503,
+      "J_train_per_frequency": [
+        0.9488364172335122,
+        0.9426442103865282,
+        0.9353971553320503
+      ],
+      "error_category": null,
+      "evaluation_number": 342,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.48196671496385646,
+        0.7135677652175605
+      ]
+    },
+    {
+      "J_train": 0.9509629590193711,
+      "J_train_per_frequency": [
+        0.9521929843145626,
+        0.9535176301785088,
+        0.9509629590193711
+      ],
+      "error_category": null,
+      "evaluation_number": 343,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.06679078648055159,
+        0.8173767052851909
+      ]
+    },
+    {
+      "J_train": 0.9512754850891885,
+      "J_train_per_frequency": [
+        0.9512754850891885,
+        0.9524506808764115,
+        0.9518169120943363
+      ],
+      "error_category": null,
+      "evaluation_number": 344,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.006051845717473137,
+        0.8126659346867335
+      ]
+    },
+    {
+      "J_train": 0.9475104055429869,
+      "J_train_per_frequency": [
+        0.9531312044842662,
+        0.9533535507830226,
+        0.9475104055429869
+      ],
+      "error_category": null,
+      "evaluation_number": 345,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.06898743414213687,
+        0.8679830027545321
+      ]
+    },
+    {
+      "J_train": 0.891644486050713,
+      "J_train_per_frequency": [
+        0.9241749860462077,
+        0.909019910187592,
+        0.891644486050713
+      ],
+      "error_category": null,
+      "evaluation_number": 346,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.7674745574022002,
+        0.8532269904154355
+      ]
+    },
+    {
+      "J_train": 0.9509824782095087,
+      "J_train_per_frequency": [
+        0.9513743695349222,
+        0.9533980855765563,
+        0.9509824782095087
+      ],
+      "error_category": null,
+      "evaluation_number": 347,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.029657703867929763,
+        0.8256809454137992
+      ]
+    },
+    {
+      "J_train": 0.8768781077728846,
+      "J_train_per_frequency": [
+        0.9139425305675721,
+        0.8970272313138766,
+        0.8768781077728846
+      ],
+      "error_category": null,
+      "evaluation_number": 348,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.8818766821596883,
+        0.839348668836861
+      ]
+    },
+    {
+      "J_train": 0.9514101183069766,
+      "J_train_per_frequency": [
+        0.9515910677116359,
+        0.9535301927265721,
+        0.9514101183069766
+      ],
+      "error_category": null,
+      "evaluation_number": 349,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.06732245549478322,
+        0.8027066837454366
+      ]
+    },
+    {
+      "J_train": 0.9512693393289675,
+      "J_train_per_frequency": [
+        0.9519234669988696,
+        0.9533939401221188,
+        0.9512693393289675
+      ],
+      "error_category": null,
+      "evaluation_number": 350,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.08080534966655167,
+        0.7996369196665847
+      ]
+    },
+    {
+      "J_train": 0.9510004710377791,
+      "J_train_per_frequency": [
+        0.9521650632165838,
+        0.953384640949536,
+        0.9510004710377791
+      ],
+      "error_category": null,
+      "evaluation_number": 351,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.08011851595492736,
+        0.8060922614894193
+      ]
+    },
+    {
+      "J_train": 0.9507719659680172,
+      "J_train_per_frequency": [
+        0.9507719659680172,
+        0.9527255957214318,
+        0.9520990967621962
+      ],
+      "error_category": null,
+      "evaluation_number": 352,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.15082154127708003,
+        0.7164215883595104
+      ]
+    },
+    {
+      "J_train": 0.9474319452738967,
+      "J_train_per_frequency": [
+        0.9474319452738967,
+        0.949108461534038,
+        0.9504031812331913
+      ],
+      "error_category": null,
+      "evaluation_number": 353,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1554775426882552,
+        0.5713890324941802
+      ]
+    },
+    {
+      "J_train": 0.9506182081710671,
+      "J_train_per_frequency": [
+        0.9524554621894099,
+        0.9530621170460841,
+        0.9506182081710671
+      ],
+      "error_category": null,
+      "evaluation_number": 354,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.10705889546387803,
+        0.7923929670540619
+      ]
+    },
+    {
+      "J_train": 0.9508149017477161,
+      "J_train_per_frequency": [
+        0.9508149017477161,
+        0.9528444833653464,
+        0.9521104921295727
+      ],
+      "error_category": null,
+      "evaluation_number": 355,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.12701723694694456,
+        0.7367672853990102
+      ]
+    },
+    {
+      "J_train": 0.9514452105142654,
+      "J_train_per_frequency": [
+        0.9514452105142654,
+        0.9534089428941003,
+        0.9516938563599202
+      ],
+      "error_category": null,
+      "evaluation_number": 356,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07996397285624363,
+        0.789142993852733
+      ]
+    },
+    {
+      "J_train": 0.9498156483318961,
+      "J_train_per_frequency": [
+        0.9498156483318961,
+        0.9520363982375911,
+        0.95285804864462
+      ],
+      "error_category": null,
+      "evaluation_number": 357,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.026228447778288422,
+        0.7529444526845764
+      ]
+    },
+    {
+      "J_train": 0.947664178279248,
+      "J_train_per_frequency": [
+        0.9527065550061877,
+        0.9527491256706728,
+        0.947664178279248
+      ],
+      "error_category": null,
+      "evaluation_number": 358,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.11742328957191878,
+        0.8295789059945777
+      ]
+    },
+    {
+      "J_train": 0.9514075050102845,
+      "J_train_per_frequency": [
+        0.9514075050102845,
+        0.9530683339468844,
+        0.9517742667537588
+      ],
+      "error_category": null,
+      "evaluation_number": 359,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.11561838386272372,
+        0.7594546826816203
+      ]
+    },
+    {
+      "J_train": 0.9485472212291316,
+      "J_train_per_frequency": [
+        0.9528386437423167,
+        0.9533695509799017,
+        0.9485472212291316
+      ],
+      "error_category": null,
+      "evaluation_number": 360,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.10242383929114146,
+        0.827855929867493
+      ]
+    },
+    {
+      "J_train": 0.9510849593868739,
+      "J_train_per_frequency": [
+        0.9520650454724724,
+        0.9534849843430081,
+        0.9510849593868739
+      ],
+      "error_category": null,
+      "evaluation_number": 361,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07088958293717706,
+        0.8109838823565909
+      ]
+    },
+    {
+      "J_train": 0.9506353089257915,
+      "J_train_per_frequency": [
+        0.9506353089257915,
+        0.9526396859903455,
+        0.9521539621059757
+      ],
+      "error_category": null,
+      "evaluation_number": 362,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1548342518723561,
+        0.7101093605088614
+      ]
+    },
+    {
+      "J_train": 0.9506952845196439,
+      "J_train_per_frequency": [
+        0.9524463397122821,
+        0.9533893096946422,
+        0.9506952845196439
+      ],
+      "error_category": null,
+      "evaluation_number": 363,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07673995897149288,
+        0.8158791978970003
+      ]
+    },
+    {
+      "J_train": 0.951442461588474,
+      "J_train_per_frequency": [
+        0.951442461588474,
+        0.9527765540543343,
+        0.951717718344468
+      ],
+      "error_category": null,
+      "evaluation_number": 364,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1450795559759065,
+        0.7366450698464178
+      ]
+    },
+    {
+      "J_train": 0.9508655983983665,
+      "J_train_per_frequency": [
+        0.9518601899441521,
+        0.953692807202626,
+        0.9508655983983665
+      ],
+      "error_category": null,
+      "evaluation_number": 365,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.05026423324921803,
+        0.8226865113606208
+      ]
+    },
+    {
+      "J_train": 0.9505481367412246,
+      "J_train_per_frequency": [
+        0.9518355293543601,
+        0.9538545473810737,
+        0.9505481367412246
+      ],
+      "error_category": null,
+      "evaluation_number": 366,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.0295557088011828,
+        0.8388780033375989
+      ]
+    },
+    {
+      "J_train": 0.9510577024264989,
+      "J_train_per_frequency": [
+        0.9510577024264989,
+        0.9522450121639812,
+        0.9526594147107914
+      ],
+      "error_category": null,
+      "evaluation_number": 367,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.026588383072521538,
+        0.7895929843696612
+      ]
+    },
+    {
+      "J_train": 0.9471012616193765,
+      "J_train_per_frequency": [
+        0.9527724412034003,
+        0.9525556567273343,
+        0.9471012616193765
+      ],
+      "error_category": null,
+      "evaluation_number": 368,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1092613475686729,
+        0.8398762516711075
+      ]
+    },
+    {
+      "J_train": 0.933615886528993,
+      "J_train_per_frequency": [
+        0.9495246725009601,
+        0.9424755603591236,
+        0.933615886528993
+      ],
+      "error_category": null,
+      "evaluation_number": 369,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.2970405398030289,
+        0.8797947788849558
+      ]
+    },
+    {
+      "J_train": 0.9440037452334861,
+      "J_train_per_frequency": [
+        0.9543142305376157,
+        0.949388296026213,
+        0.9440037452334861
+      ],
+      "error_category": null,
+      "evaluation_number": 370,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1263324053513908,
+        0.8797947788849558
+      ]
+    },
+    {
+      "J_train": 0.9496306327799056,
+      "J_train_per_frequency": [
+        0.9522310416315043,
+        0.9541005701945663,
+        0.9496306327799056
+      ],
+      "error_category": null,
+      "evaluation_number": 371,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.0071385522392906076,
+        0.8660907510527003
+      ]
+    },
+    {
+      "J_train": 0.9513894103830408,
+      "J_train_per_frequency": [
+        0.9514179848679096,
+        0.953486816175606,
+        0.9513894103830408
+      ],
+      "error_category": null,
+      "evaluation_number": 372,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.05130719756558666,
+        0.8118469160379177
+      ]
+    },
+    {
+      "J_train": 0.9509761489440155,
+      "J_train_per_frequency": [
+        0.9514457612867759,
+        0.9532892674420292,
+        0.9509761489440155
+      ],
+      "error_category": null,
+      "evaluation_number": 373,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.0183721407069673,
+        0.8314252576261173
+      ]
+    },
+    {
+      "J_train": 0.9490483470076506,
+      "J_train_per_frequency": [
+        0.9529828881622948,
+        0.953693336853996,
+        0.9490483470076506
+      ],
+      "error_category": null,
+      "evaluation_number": 374,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.04052312134274838,
+        0.8583238982675223
+      ]
+    },
+    {
+      "J_train": 0.9498103129885865,
+      "J_train_per_frequency": [
+        0.9528653087234319,
+        0.953297374974208,
+        0.9498103129885865
+      ],
+      "error_category": null,
+      "evaluation_number": 375,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07851138647680811,
+        0.8256714206959355
+      ]
+    },
+    {
+      "J_train": 0.9509972277520069,
+      "J_train_per_frequency": [
+        0.9509972277520069,
+        0.9524588983061671,
+        0.9526125290545698
+      ],
+      "error_category": null,
+      "evaluation_number": 376,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.05863304187987589,
+        0.7793324008008968
+      ]
+    },
+    {
+      "J_train": 0.949310902814891,
+      "J_train_per_frequency": [
+        0.949310902814891,
+        0.9518778176131176,
+        0.9529702932070591
+      ],
+      "error_category": null,
+      "evaluation_number": 377,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.01775277972595446,
+        0.745229004733033
+      ]
+    },
+    {
+      "J_train": 0.9503626921425755,
+      "J_train_per_frequency": [
+        0.9521813140504305,
+        0.9523157886620639,
+        0.9503626921425755
+      ],
+      "error_category": null,
+      "evaluation_number": 378,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.17247688467928468,
+        0.7417793795444614
+      ]
+    },
+    {
+      "J_train": 0.9509302428378893,
+      "J_train_per_frequency": [
+        0.9515594225973876,
+        0.9532937425164549,
+        0.9509302428378893
+      ],
+      "error_category": null,
+      "evaluation_number": 379,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.003445100524810285,
+        0.8430813206394959
+      ]
+    },
+    {
+      "J_train": 0.9503892120960951,
+      "J_train_per_frequency": [
+        0.9503892120960951,
+        0.9520513667407526,
+        0.9525055552702831
+      ],
+      "error_category": null,
+      "evaluation_number": 380,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.130417084897669,
+        0.7130856587283462
+      ]
+    },
+    {
+      "J_train": 0.951211063154997,
+      "J_train_per_frequency": [
+        0.951211063154997,
+        0.9532634095549738,
+        0.9518780696843732
+      ],
+      "error_category": null,
+      "evaluation_number": 381,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07869394520509831,
+        0.7849363349360488
+      ]
+    },
+    {
+      "J_train": 0.9498379063625981,
+      "J_train_per_frequency": [
+        0.9498379063625981,
+        0.9520037267983483,
+        0.9528056200586181
+      ],
+      "error_category": null,
+      "evaluation_number": 382,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.030658797064566146,
+        0.7496871169207788
+      ]
+    },
+    {
+      "J_train": 0.9512816575048185,
+      "J_train_per_frequency": [
+        0.9512816575048185,
+        0.9533322745434386,
+        0.9514639220798141
+      ],
+      "error_category": null,
+      "evaluation_number": 383,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.04038152953938051,
+        0.8157286966190438
+      ]
+    },
+    {
+      "J_train": 0.9514687706640064,
+      "J_train_per_frequency": [
+        0.9518675882606545,
+        0.9530128451823596,
+        0.9514687706640064
+      ],
+      "error_category": null,
+      "evaluation_number": 384,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1189425770139595,
+        0.7678825144793706
+      ]
+    },
+    {
+      "J_train": 0.9508807052046683,
+      "J_train_per_frequency": [
+        0.9508807052046683,
+        0.9523989799921188,
+        0.952706882308963
+      ],
+      "error_category": null,
+      "evaluation_number": 385,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07295669126324356,
+        0.7666121761076381
+      ]
+    },
+    {
+      "J_train": 0.9486046535059732,
+      "J_train_per_frequency": [
+        0.9486046535059732,
+        0.9505898211942763,
+        0.952206872199034
+      ],
+      "error_category": null,
+      "evaluation_number": 386,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07072676307320386,
+        0.6771259701345116
+      ]
+    },
+    {
+      "J_train": 0.9515207917573862,
+      "J_train_per_frequency": [
+        0.9515207917573862,
+        0.9533126274529896,
+        0.9515832604129155
+      ],
+      "error_category": null,
+      "evaluation_number": 387,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.09017883637515134,
+        0.7826065870789046
+      ]
+    },
+    {
+      "J_train": 0.9508509485470475,
+      "J_train_per_frequency": [
+        0.9522528341746863,
+        0.9531296519274762,
+        0.9508509485470475
+      ],
+      "error_category": null,
+      "evaluation_number": 388,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.10371261752996941,
+        0.7896787842243296
+      ]
+    },
+    {
+      "J_train": 0.9512090330783147,
+      "J_train_per_frequency": [
+        0.9518307039979654,
+        0.9535690189544732,
+        0.9512090330783147
+      ],
+      "error_category": null,
+      "evaluation_number": 389,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.06320248779192655,
+        0.8115678192155544
+      ]
+    },
+    {
+      "J_train": 0.922069743273274,
+      "J_train_per_frequency": [
+        0.9419939363950823,
+        0.9320009353728224,
+        0.922069743273274
+      ],
+      "error_category": null,
+      "evaluation_number": 390,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.5462012086063623,
+        0.8135330243938331
+      ]
+    },
+    {
+      "J_train": 0.9507027621147649,
+      "J_train_per_frequency": [
+        0.9507027621147649,
+        0.9523701663416106,
+        0.9528168472682832
+      ],
+      "error_category": null,
+      "evaluation_number": 391,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.09626541039343722,
+        0.7476382922057885
+      ]
+    },
+    {
+      "J_train": 0.9502204007366204,
+      "J_train_per_frequency": [
+        0.9526551777259483,
+        0.9533734049151379,
+        0.9502204007366204
+      ],
+      "error_category": null,
+      "evaluation_number": 392,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07530584112223293,
+        0.8224673875338335
+      ]
+    },
+    {
+      "J_train": 0.9490242959157537,
+      "J_train_per_frequency": [
+        0.9521311682702853,
+        0.9526299516377958,
+        0.9490242959157537
+      ],
+      "error_category": null,
+      "evaluation_number": 393,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.18458911500810593,
+        0.7583592324991784
+      ]
+    },
+    {
+      "J_train": 0.9509827162644549,
+      "J_train_per_frequency": [
+        0.9509827162644549,
+        0.9520618398960384,
+        0.9527396219972819
+      ],
+      "error_category": null,
+      "evaluation_number": 394,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.045036145467739874,
+        0.7788864440736858
+      ]
+    },
+    {
+      "J_train": 0.9512666784515307,
+      "J_train_per_frequency": [
+        0.9512666784515307,
+        0.9533121167502357,
+        0.9518354780133609
+      ],
+      "error_category": null,
+      "evaluation_number": 395,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07603964365458954,
+        0.7883309773504588
+      ]
+    },
+    {
+      "J_train": 0.9510688737039391,
+      "J_train_per_frequency": [
+        0.9520601140325807,
+        0.9529861750832026,
+        0.9510688737039391
+      ],
+      "error_category": null,
+      "evaluation_number": 396,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.11959814832602578,
+        0.7722224933910591
+      ]
+    },
+    {
+      "J_train": 0.9506969846434912,
+      "J_train_per_frequency": [
+        0.9506969846434912,
+        0.95188269392305,
+        0.952568505741552
+      ],
+      "error_category": null,
+      "evaluation_number": 397,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.08325240968749242,
+        0.7464420627709029
+      ]
+    },
+    {
+      "J_train": 0.9511685243418886,
+      "J_train_per_frequency": [
+        0.9518746158171846,
+        0.9531367953032894,
+        0.9511685243418886
+      ],
+      "error_category": null,
+      "evaluation_number": 398,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.10674139730889809,
+        0.7777525104840364
+      ]
+    },
+    {
+      "J_train": 0.945760289792255,
+      "J_train_per_frequency": [
+        0.9535892525252211,
+        0.9514016532798878,
+        0.945760289792255
+      ],
+      "error_category": null,
+      "evaluation_number": 399,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1105355885563935,
+        0.8647349367454351
+      ]
+    },
+    {
+      "J_train": 0.9514040716128053,
+      "J_train_per_frequency": [
+        0.9514040716128053,
+        0.9528242336386538,
+        0.9516127623456767
+      ],
+      "error_category": null,
+      "evaluation_number": 400,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.012701379764522902,
+        0.8242822934382519
+      ]
+    },
+    {
+      "J_train": 0.9507923916749216,
+      "J_train_per_frequency": [
+        0.9520981143005327,
+        0.9536503099953423,
+        0.9507923916749216
+      ],
+      "error_category": null,
+      "evaluation_number": 401,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.054034622175973546,
+        0.8252599995804997
+      ]
+    },
+    {
+      "J_train": 0.9509073670736233,
+      "J_train_per_frequency": [
+        0.9517443096669871,
+        0.9537245237547306,
+        0.9509073670736233
+      ],
+      "error_category": null,
+      "evaluation_number": 402,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.046880795996539604,
+        0.8227599820649463
+      ]
+    },
+    {
+      "J_train": 0.9515646298563502,
+      "J_train_per_frequency": [
+        0.9516923201316349,
+        0.952986331986087,
+        0.9515646298563502
+      ],
+      "error_category": null,
+      "evaluation_number": 403,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.12282870240267818,
+        0.7604730713425825
+      ]
+    },
+    {
+      "J_train": 0.9493425827650767,
+      "J_train_per_frequency": [
+        0.9493425827650767,
+        0.9510814820372231,
+        0.9517130080130776
+      ],
+      "error_category": null,
+      "evaluation_number": 404,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.12795701260971115,
+        0.6593629344812177
+      ]
+    },
+    {
+      "J_train": 0.9511298881038418,
+      "J_train_per_frequency": [
+        0.9520426285928628,
+        0.9532940102805423,
+        0.9511298881038418
+      ],
+      "error_category": null,
+      "evaluation_number": 405,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.0900077933635608,
+        0.795202926858049
+      ]
+    },
+    {
+      "J_train": 0.9515156129151638,
+      "J_train_per_frequency": [
+        0.9515881957027663,
+        0.9535035536667791,
+        0.9515156129151638
+      ],
+      "error_category": null,
+      "evaluation_number": 406,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07013957337901339,
+        0.8003597852037364
+      ]
+    },
+    {
+      "J_train": 0.9510959461132248,
+      "J_train_per_frequency": [
+        0.951675720602357,
+        0.9536871605889679,
+        0.9510959461132248
+      ],
+      "error_category": null,
+      "evaluation_number": 407,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.048808727079273306,
+        0.8196388871939444
+      ]
+    },
+    {
+      "J_train": 0.8942708532726948,
+      "J_train_per_frequency": [
+        0.925972011023892,
+        0.9111643072612469,
+        0.8942708532726948
+      ],
+      "error_category": null,
+      "evaluation_number": 408,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.7358104295401308,
+        0.8676108903011146
+      ]
+    },
+    {
+      "J_train": 0.9453495635855353,
+      "J_train_per_frequency": [
+        0.9537943333856221,
+        0.9509575640072477,
+        0.9453495635855353
+      ],
+      "error_category": null,
+      "evaluation_number": 409,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.11490170847152492,
+        0.8679830027545321
+      ]
+    },
+    {
+      "J_train": 0.950295792458299,
+      "J_train_per_frequency": [
+        0.950295792458299,
+        0.9517163308947476,
+        0.9522470981038744
+      ],
+      "error_category": null,
+      "evaluation_number": 410,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.0723497688829785,
+        0.7243945530549489
+      ]
+    },
+    {
+      "J_train": 0.9507102954137544,
+      "J_train_per_frequency": [
+        0.9521929414673704,
+        0.9524276200963058,
+        0.9507102954137544
+      ],
+      "error_category": null,
+      "evaluation_number": 411,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.16713772754590261,
+        0.740559631113269
+      ]
+    },
+    {
+      "J_train": 0.9508620784870443,
+      "J_train_per_frequency": [
+        0.9521728600221094,
+        0.9530559574097837,
+        0.9508620784870443
+      ],
+      "error_category": null,
+      "evaluation_number": 412,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.11165728706121769,
+        0.7813688974821675
+      ]
+    },
+    {
+      "J_train": 0.9163509448406879,
+      "J_train_per_frequency": [
+        0.9391321475263618,
+        0.9282561093941295,
+        0.9163509448406879
+      ],
+      "error_category": null,
+      "evaluation_number": 413,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.5330041225834566,
+        0.875162530407839
+      ]
+    },
+    {
+      "J_train": 0.9511356458597829,
+      "J_train_per_frequency": [
+        0.9511356458597829,
+        0.9531887692402147,
+        0.9518617008911265
+      ],
+      "error_category": null,
+      "evaluation_number": 414,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.056577352076469745,
+        0.7994967331288283
+      ]
+    },
+    {
+      "J_train": 0.9513334049806331,
+      "J_train_per_frequency": [
+        0.9513334049806331,
+        0.9534109194826421,
+        0.951410496854185
+      ],
+      "error_category": null,
+      "evaluation_number": 415,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.05607696194911266,
+        0.8060922614894193
+      ]
+    },
+    {
+      "J_train": 0.9472972876209934,
+      "J_train_per_frequency": [
+        0.9530842725894261,
+        0.9531251716515262,
+        0.9472972876209934
+      ],
+      "error_category": null,
+      "evaluation_number": 416,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07421323229797466,
+        0.8677620697374289
+      ]
+    },
+    {
+      "J_train": 0.9511668094513896,
+      "J_train_per_frequency": [
+        0.9520913305107576,
+        0.9529030077523508,
+        0.9511668094513896
+      ],
+      "error_category": null,
+      "evaluation_number": 417,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.12706278453144726,
+        0.767156675083372
+      ]
+    },
+    {
+      "J_train": 0.9510375944131331,
+      "J_train_per_frequency": [
+        0.9510375944131331,
+        0.9530777254738705,
+        0.9519962272791198
+      ],
+      "error_category": null,
+      "evaluation_number": 418,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.10085441882256418,
+        0.7630278286157882
+      ]
+    },
+    {
+      "J_train": 0.949203261294694,
+      "J_train_per_frequency": [
+        0.949203261294694,
+        0.9514574305198671,
+        0.9529461377365697
+      ],
+      "error_category": null,
+      "evaluation_number": 419,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.018005917069821076,
+        0.7367672853990102
+      ]
+    },
+    {
+      "J_train": 0.921900909934369,
+      "J_train_per_frequency": [
+        0.9422663914077086,
+        0.9318199425160939,
+        0.921900909934369
+      ],
+      "error_category": null,
+      "evaluation_number": 420,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.48309519206707086,
+        0.8657828689381472
+      ]
+    },
+    {
+      "J_train": 0.9510627776177059,
+      "J_train_per_frequency": [
+        0.9515105530283959,
+        0.9535793394555367,
+        0.9510627776177059
+      ],
+      "error_category": null,
+      "evaluation_number": 421,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.04208968307049665,
+        0.8214101373320929
+      ]
+    },
+    {
+      "J_train": 0.9507469438417018,
+      "J_train_per_frequency": [
+        0.9519939501273832,
+        0.9537460049318763,
+        0.9507469438417018
+      ],
+      "error_category": null,
+      "evaluation_number": 422,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.044540780496528654,
+        0.8304168118846251
+      ]
+    },
+    {
+      "J_train": 0.9497408444912544,
+      "J_train_per_frequency": [
+        0.9527004834784697,
+        0.9529558843504357,
+        0.9497408444912544
+      ],
+      "error_category": null,
+      "evaluation_number": 423,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.11561838386272372,
+        0.8047194284333272
+      ]
+    },
+    {
+      "J_train": 0.9499072215079225,
+      "J_train_per_frequency": [
+        0.9527509642559702,
+        0.9533960753965591,
+        0.9499072215079225
+      ],
+      "error_category": null,
+      "evaluation_number": 424,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07167411458345946,
+        0.827855929867493
+      ]
+    },
+    {
+      "J_train": 0.9512959253053804,
+      "J_train_per_frequency": [
+        0.9512959253053804,
+        0.9524106055105332,
+        0.951785849262578
+      ],
+      "error_category": null,
+      "evaluation_number": 425,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.00994039607113395,
+        0.8135435952682483
+      ]
+    },
+    {
+      "J_train": 0.9512861577170609,
+      "J_train_per_frequency": [
+        0.9514003343846198,
+        0.9530936225078085,
+        0.9512861577170609
+      ],
+      "error_category": null,
+      "evaluation_number": 426,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.020117697367448673,
+        0.8250573429553502
+      ]
+    },
+    {
+      "J_train": 0.9508644399101637,
+      "J_train_per_frequency": [
+        0.9508644399101637,
+        0.952803393319867,
+        0.9525704551617741
+      ],
+      "error_category": null,
+      "evaluation_number": 427,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.08443265788930665,
+        0.7678748640109263
+      ]
+    },
+    {
+      "J_train": 0.9510486267428543,
+      "J_train_per_frequency": [
+        0.9517567107133985,
+        0.9536886388703207,
+        0.9510486267428543
+      ],
+      "error_category": null,
+      "evaluation_number": 428,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.05070122913480157,
+        0.8199496556576664
+      ]
+    },
+    {
+      "J_train": 0.9512611023192553,
+      "J_train_per_frequency": [
+        0.9513465824156755,
+        0.9532071018710365,
+        0.9512611023192553
+      ],
+      "error_category": null,
+      "evaluation_number": 429,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.029696140760415657,
+        0.8205559117227663
+      ]
+    },
+    {
+      "J_train": 0.9512085068609253,
+      "J_train_per_frequency": [
+        0.9512085068609253,
+        0.9532929070090506,
+        0.9519107613073629
+      ],
+      "error_category": null,
+      "evaluation_number": 430,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.06551515294894411,
+        0.7956449534266232
+      ]
+    },
+    {
+      "J_train": 0.9508740031735292,
+      "J_train_per_frequency": [
+        0.9508740031735292,
+        0.9522097996185099,
+        0.952671241908063
+      ],
+      "error_category": null,
+      "evaluation_number": 431,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.026588383072521538,
+        0.7764806702252207
+      ]
+    },
+    {
+      "J_train": 0.9514215569326604,
+      "J_train_per_frequency": [
+        0.9514215569326604,
+        0.9528634489937587,
+        0.9517468009838866
+      ],
+      "error_category": null,
+      "evaluation_number": 432,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.13646666114991268,
+        0.7430350475024643
+      ]
+    },
+    {
+      "J_train": 0.9501038471045552,
+      "J_train_per_frequency": [
+        0.9517650428729967,
+        0.9538536002544807,
+        0.9501038471045552
+      ],
+      "error_category": null,
+      "evaluation_number": 433,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.008291778914875148,
+        0.8546003930329324
+      ]
+    },
+    {
+      "J_train": 0.951312936946862,
+      "J_train_per_frequency": [
+        0.951312936946862,
+        0.9533203231098665,
+        0.9517596270338148
+      ],
+      "error_category": null,
+      "evaluation_number": 434,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.08690555504290387,
+        0.7805203576389121
+      ]
+    },
+    {
+      "J_train": 0.9511216906472698,
+      "J_train_per_frequency": [
+        0.9519544431736682,
+        0.9530734072671556,
+        0.9511216906472698
+      ],
+      "error_category": null,
+      "evaluation_number": 435,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.11230186150769389,
+        0.7753149619797531
+      ]
+    },
+    {
+      "J_train": 0.9510149885219978,
+      "J_train_per_frequency": [
+        0.9521526870539885,
+        0.9534036100193717,
+        0.9510149885219978
+      ],
+      "error_category": null,
+      "evaluation_number": 436,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07835812538257031,
+        0.8071834210952258
+      ]
+    },
+    {
+      "J_train": 0.9499598010877651,
+      "J_train_per_frequency": [
+        0.9523651037444227,
+        0.9537306721330134,
+        0.9499598010877651
+      ],
+      "error_category": null,
+      "evaluation_number": 437,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.04437212999229867,
+        0.8394532865311188
+      ]
+    },
+    {
+      "J_train": 0.9445293990286652,
+      "J_train_per_frequency": [
+        0.9534823860525558,
+        0.9493099071728566,
+        0.9445293990286652
+      ],
+      "error_category": null,
+      "evaluation_number": 438,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1944139182827912,
+        0.8166883730155263
+      ]
+    },
+    {
+      "J_train": 0.9513118085897311,
+      "J_train_per_frequency": [
+        0.9513118085897311,
+        0.9528647902208448,
+        0.9516462096082655
+      ],
+      "error_category": null,
+      "evaluation_number": 439,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.026451808636491436,
+        0.814435499082172
+      ]
+    },
+    {
+      "J_train": 0.9513145943065208,
+      "J_train_per_frequency": [
+        0.9516050953068074,
+        0.9536189909991294,
+        0.9513145943065208
+      ],
+      "error_category": null,
+      "evaluation_number": 440,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.05497010566944993,
+        0.8130414230232614
+      ]
+    },
+    {
+      "J_train": 0.9515393469084892,
+      "J_train_per_frequency": [
+        0.9515393469084892,
+        0.9534328263371242,
+        0.9516236296946958
+      ],
+      "error_category": null,
+      "evaluation_number": 441,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07756544851078856,
+        0.7932312760149486
+      ]
+    },
+    {
+      "J_train": 0.9492886274205774,
+      "J_train_per_frequency": [
+        0.9525610754588884,
+        0.9531417270540953,
+        0.9492886274205774
+      ],
+      "error_category": null,
+      "evaluation_number": 442,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.1347427594743107,
+        0.7968156544038991
+      ]
+    },
+    {
+      "J_train": 0.9502842460138282,
+      "J_train_per_frequency": [
+        0.9519075703245693,
+        0.9539160398206161,
+        0.9502842460138282
+      ],
+      "error_category": null,
+      "evaluation_number": 443,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.026390410442112266,
+        0.8430813206394959
+      ]
+    },
+    {
+      "J_train": 0.9510929174643231,
+      "J_train_per_frequency": [
+        0.9520912390350955,
+        0.9533287949497203,
+        0.9510929174643231
+      ],
+      "error_category": null,
+      "evaluation_number": 444,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.08620524828472331,
+        0.7994271368319807
+      ]
+    },
+    {
+      "J_train": 0.9506095382633377,
+      "J_train_per_frequency": [
+        0.9525155175329694,
+        0.9533590069701318,
+        0.9506095382633377
+      ],
+      "error_category": null,
+      "evaluation_number": 445,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.07869394520509831,
+        0.8161393152799368
+      ]
+    },
+    {
+      "J_train": 0.9515952408150998,
+      "J_train_per_frequency": [
+        0.9516502373464304,
+        0.9529686585548686,
+        0.9515952408150998
+      ],
+      "error_category": null,
+      "evaluation_number": 446,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.12483583577700774,
+        0.7578470959742472
+      ]
+    },
+    {
+      "J_train": 0.9514387738760867,
+      "J_train_per_frequency": [
+        0.951770851291062,
+        0.9526302319611072,
+        0.9514387738760867
+      ],
+      "error_category": null,
+      "evaluation_number": 447,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.15658240299121806,
+        0.7356851333671515
+      ]
+    },
+    {
+      "J_train": 0.9513856519514736,
+      "J_train_per_frequency": [
+        0.9518465046926903,
+        0.9526636510038268,
+        0.9513856519514736
+      ],
+      "error_category": null,
+      "evaluation_number": 448,
+      "reason": null,
+      "status": "valid",
+      "vector": [
+        0.15255293564866346,
+        0.7407998931973065
+      ]
+    }
+  ],
+  "completed_generations": 6,
+  "config_sha256": "83eb765dc0fb5b8803e8bc07c4ea4a69f2e4808fc1a623f51f1ffb664fec40d7",
+  "environment": {
+    "machine": "arm64",
+    "numpy": "2.5.5",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.0",
+    "scipy": "1.18.1"
+  },
+  "error_counts": {
+    "expected_numerical_failures": 0,
+    "invalid_candidates": 0
+  },
+  "error_log": [],
+  "external_call_count": 448,
+  "failed_candidate_records": 0,
+  "family": "binary",
+  "git_commit": "9bc2c0eff270b3fe19cb072ba6bed4fe0eef85ce",
+  "invalid_candidate_records": 0,
+  "locked_vector_normalized": [
+    0.12483583577700774,
+    0.7578470959742472
+  ],
+  "nfev": 448,
+  "nominal_state_codes": 64,
+  "numerically_distinct_states_across_all_frequencies": 64,
+  "optimizer_seconds": 2.8995624170056544,
+  "postselection_train_seconds": 0.0,
+  "protocol_id": "AMN-SWITCHED-BANK-BENCHMARK-v1.0d",
+  "schema": "AMN-full-benchmark-run-v1.2a",
+  "scipy_message": "callback function requested stop early",
+  "seed": 106,
+  "state_equivalence_tolerances": {
+    "abs_A_D": 1e-10,
+    "abs_B_ohm": 1e-08,
+    "abs_C_siemens": 1e-10,
+    "relative": 1e-08
+  },
+  "stop_reason": "five_complete_generations_below_improvement_threshold",
+  "total_wall_seconds": 3.013265833025798,
+  "validation_seconds": 0.01809891703305766
+}

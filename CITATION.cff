@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the AMN TCAS-I manuscript and this reproduction package by title and version. Code and content have separate licenses listed in LICENSE_MATRIX.md. No DOI has been assigned."
+version: "1.0.0"
+title: "AMN R-004 and A–D Reproduction Package"
+authors:
+  - family-names: Sjöblom
+    given-names: Peter
+    affiliation: "Lund University, MAX IV Laboratory"
+    orcid: "https://orcid.org/0000-0001-6164-4908"
+abstract: >-
+  Reproduction materials for rigorous interval certification of two fixed
+  candidates in a synthetic passive switched-bank model, together with an
+  eight-case A–D method ablation. The package does not claim global family
+  separation or hardware validation.
